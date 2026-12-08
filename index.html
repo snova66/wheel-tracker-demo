@@ -146,7 +146,7 @@ html,body{padding-top:0;}
   </div>
   <a class="demo-etsy" href="https://www.etsy.com/listing/4627659045/options-wheel-tracker-cost-basis-ledger" target="_blank" rel="noopener">Get it on Etsy</a>
 </div>
-<app-icon data-id="1" hidden="" data-icon="target" data-palette="Dark"></app-icon> <nav data-id="2" class="nav-bar"><span data-id="3" class="nav-logo">🎯 Wheel Tracker</span> <button data-id="4" class="tab-btn active" data-action="tab" data-tab="dashboard">Dashboard</button> <button data-id="5" class="tab-btn" data-action="tab" data-tab="positions">Positions</button> <button data-id="6" class="tab-btn" data-action="tab" data-tab="watchlist">Watchlist</button> <button data-id="7" class="tab-btn" data-action="tab" data-tab="tradelog">Trade Log</button> <button data-id="8" class="tab-btn" data-action="tab" data-tab="performance">Performance</button><button class="tab-btn" data-action="tab" data-tab="tax">Taxes</button><button class="tab-btn" data-action="tab" data-tab="margin">Margin</button> <button data-id="9" class="tab-btn" data-action="tab" data-tab="finder">Finder</button> <button data-id="10" class="tab-btn" data-action="tab" data-tab="research">Research</button> <button data-id="11" class="tab-btn" data-action="tab" data-tab="forecasts">Forecasts</button> <button data-id="12" class="tab-btn" data-action="tab" data-tab="review">Review</button><button class="tab-btn" data-action="tab" data-tab="roadmap">Roadmap</button> <button data-id="13" class="tab-btn" data-action="tab" data-tab="settings">Settings</button> <span data-id="14" class="nav-spacer"></span> <button class="nav-action blue" data-action="openGuide" title="How to use Wheel Tracker">❓ How to use</button> <button data-id="15" class="nav-action green" data-action="openPrices">📝 Update Prices</button> <button data-id="16" class="nav-action blue" data-action="exportData">⬇️ Export</button><button class="nav-action blue" data-action="askCopilot">💬 Ask</button><button class="nav-action blue" id="priv-btn" data-action="togglePrivacy">🙈 Hide $</button><button class="nav-action blue" data-action="importCsv">📄 CSV</button><button data-id="17" class="nav-action blue" data-action="importData">⬆️ Import</button></nav> <div id="app" data-id="18" style="max-width:1200px;margin:0 auto;padding:16px;"><div id="sample-banner" class="alert-box alert-gold" style="margin-bottom:16px;"><strong>Sample data.</strong> This is a fictional demo portfolio so you can learn the tracker. Replace it with your own trades in the Trade Log, or start blank in Settings. Not financial advice. No broker access. Your data stays in your browser.</div><div id="backup-banner" class="alert-box alert-blue" style="display:none;margin-bottom:16px;"></div><div id="pane-dashboard" data-id="19" class="tab-pane active"></div> <div id="pane-positions" data-id="20" class="tab-pane"></div> <div id="pane-watchlist" data-id="21" class="tab-pane"></div> <div id="pane-tradelog" data-id="22" class="tab-pane"></div> <div id="pane-performance" data-id="23" class="tab-pane"></div><div id="pane-tax" class="tab-pane"></div> <div id="pane-finder" data-id="24" class="tab-pane"></div> <div id="pane-research" data-id="25" class="tab-pane"></div> <div id="pane-forecasts" data-id="26" class="tab-pane"></div> <div id="pane-review" data-id="27" class="tab-pane"></div> <div id="pane-roadmap" class="tab-pane"></div><div id="pane-margin" class="tab-pane"></div><div id="pane-settings" data-id="28" class="tab-pane"></div></div> <div id="modal-prices" data-id="29" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.82);z-index:500;align-items:center;justify-content:center;"><div data-id="30" style="background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:24px;width:400px;max-width:95vw;max-height:90vh;overflow-y:auto;"><div data-id="31" style="display:flex;justify-content:space-between;margin-bottom:16px;"><h3 data-id="32" style="margin:0;color:var(--white);">📝 Update Prices</h3> <button data-id="33" data-action="closePrices" style="background:none;border:none;color:var(--muted);font-size:20px;cursor:pointer;">✕</button></div> <p data-id="34" style="color:var(--muted);font-size:12px;margin:0 0 16px;">Enter closing prices from your broker. Saved in your browser.</p> <div id="price-grid" data-id="35" style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:20px;"></div> <p data-id="36" style="color:var(--muted);font-size:11px;margin:0 0 16px;">💡 Tip: Ask Copilot in chat to fetch today's prices — I update the app automatically via the daily task.</p> <button data-id="37" data-action="savePrices" style="width:100%;padding:11px;background:var(--green);color:#000;border:none;border-radius:7px;font-weight:700;font-size:14px;cursor:pointer;">💾 Save Prices</button></div></div> <div id="welcome-ov" class="overlay-modal" data-required="1"><div class="overlay-panel" style="width:560px;"><div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;"><h2 style="margin:0;">Welcome to Wheel Tracker</h2><button type="button" id="welcome-close" class="btn btn-outline" style="display:none;padding:4px 10px;" data-action="closeWelcome">✕</button></div><p style="margin:12px 0;font-size:14px;line-height:1.6;">A single-file tracker for cash-secured puts, assigned shares, and covered calls. Nothing leaves this browser.</p><div class="alert-box" style="border-left:3px solid var(--gold);background:rgba(227,179,65,0.08);color:var(--text);"><strong>Not financial advice. No broker access. Your data stays in your browser.</strong></div><p style="margin:14px 0 8px;font-size:13px;color:var(--muted);">Choose how to start. You can also import trades from a broker CSV anytime (the CSV button in the bar, or Settings).</p><div style="display:flex;flex-direction:column;gap:10px;margin-top:16px;"><button type="button" class="btn btn-green" data-action="chooseSample" style="width:100%;padding:12px;">Explore with sample data</button><button type="button" class="btn btn-outline" data-action="chooseBlank" style="width:100%;padding:12px;">Start blank</button></div><p style="margin:12px 0 0;font-size:12px;color:var(--muted);">Sample data is fictional and clearly labeled. You can change this later in Settings.</p>
+<app-icon data-id="1" hidden="" data-icon="target" data-palette="Dark"></app-icon> <nav data-id="2" class="nav-bar"><span data-id="3" class="nav-logo">🎯 Wheel Tracker</span> <button data-id="4" class="tab-btn active" data-action="tab" data-tab="dashboard">Dashboard</button> <button data-id="5" class="tab-btn" data-action="tab" data-tab="positions">Positions</button> <button data-id="6" class="tab-btn" data-action="tab" data-tab="watchlist">Watchlist</button> <button data-id="7" class="tab-btn" data-action="tab" data-tab="tradelog">Trade Log</button> <button data-id="8" class="tab-btn" data-action="tab" data-tab="performance">Performance</button><button class="tab-btn" data-action="tab" data-tab="tax">Taxes</button><button class="tab-btn" data-action="tab" data-tab="margin">Margin</button> <button data-id="9" class="tab-btn" data-action="tab" data-tab="finder">Finder</button> <button data-id="10" class="tab-btn" data-action="tab" data-tab="research">Research</button> <button data-id="11" class="tab-btn" data-action="tab" data-tab="forecasts">Forecasts</button> <button data-id="12" class="tab-btn" data-action="tab" data-tab="review">Review</button><button class="tab-btn" data-action="tab" data-tab="roadmap">Roadmap</button> <button data-id="13" class="tab-btn" data-action="tab" data-tab="settings">Settings</button> <span data-id="14" class="nav-spacer"></span> <button class="nav-action blue" data-action="openGuide" title="How to use Wheel Tracker">❓ How to use</button> <button data-id="15" class="nav-action green" data-action="openPrices">📝 Update Prices</button> <button data-id="16" class="nav-action blue" data-action="exportData">⬇️ Export</button><button class="nav-action blue" id="priv-btn" data-action="togglePrivacy">🙈 Hide $</button><button class="nav-action blue" data-action="importCsv">📄 CSV</button><button data-id="17" class="nav-action blue" data-action="importData">⬆️ Import</button></nav> <div id="app" data-id="18" style="max-width:1200px;margin:0 auto;padding:16px;"><div id="sample-banner" class="alert-box alert-gold" style="margin-bottom:16px;"><strong>Sample data.</strong> This is a fictional demo portfolio so you can learn the tracker. Replace it with your own trades in the Trade Log, or start blank in Settings. Not financial advice. No broker access. Your data stays in your browser.</div><div id="backup-banner" class="alert-box alert-blue" style="display:none;margin-bottom:16px;"></div><div id="pane-dashboard" data-id="19" class="tab-pane active"></div> <div id="pane-positions" data-id="20" class="tab-pane"></div> <div id="pane-watchlist" data-id="21" class="tab-pane"></div> <div id="pane-tradelog" data-id="22" class="tab-pane"></div> <div id="pane-performance" data-id="23" class="tab-pane"></div><div id="pane-tax" class="tab-pane"></div> <div id="pane-finder" data-id="24" class="tab-pane"></div> <div id="pane-research" data-id="25" class="tab-pane"></div> <div id="pane-forecasts" data-id="26" class="tab-pane"></div> <div id="pane-review" data-id="27" class="tab-pane"></div> <div id="pane-roadmap" class="tab-pane"></div><div id="pane-margin" class="tab-pane"></div><div id="pane-settings" data-id="28" class="tab-pane"></div></div> <div id="modal-prices" data-id="29" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.82);z-index:500;align-items:center;justify-content:center;"><div data-id="30" style="background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:24px;width:400px;max-width:95vw;max-height:90vh;overflow-y:auto;"><div data-id="31" style="display:flex;justify-content:space-between;margin-bottom:16px;"><h3 data-id="32" style="margin:0;color:var(--white);">📝 Update Prices</h3> <button data-id="33" data-action="closePrices" style="background:none;border:none;color:var(--muted);font-size:20px;cursor:pointer;">✕</button></div> <p data-id="34" style="color:var(--muted);font-size:12px;margin:0 0 16px;">Enter closing prices from your broker. Saved in your browser.</p> <div id="price-grid" data-id="35" style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:20px;"></div> <p data-id="36" style="color:var(--muted);font-size:11px;margin:0 0 16px;">💡 Tip: Type each ticker’s latest close from your broker or any quote page, then Save Prices. There is no live price feed; prices stay in this browser.</p> <button data-id="37" data-action="savePrices" style="width:100%;padding:11px;background:var(--green);color:#000;border:none;border-radius:7px;font-weight:700;font-size:14px;cursor:pointer;">💾 Save Prices</button></div></div> <div id="welcome-ov" class="overlay-modal" data-required="1"><div class="overlay-panel" style="width:560px;"><div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;"><h2 style="margin:0;">Welcome to Wheel Tracker</h2><button type="button" id="welcome-close" class="btn btn-outline" style="display:none;padding:4px 10px;" data-action="closeWelcome">✕</button></div><p style="margin:12px 0;font-size:14px;line-height:1.6;">A single-file tracker for cash-secured puts, assigned shares, and covered calls. Nothing leaves this browser.</p><div class="alert-box" style="border-left:3px solid var(--gold);background:rgba(227,179,65,0.08);color:var(--text);"><strong>Not financial advice. No broker access. Your data stays in your browser.</strong></div><p style="margin:14px 0 8px;font-size:13px;color:var(--muted);">Choose how to start. You can also import trades from a broker CSV anytime (the CSV button in the bar, or Settings).</p><div style="display:flex;flex-direction:column;gap:10px;margin-top:16px;"><button type="button" class="btn btn-green" data-action="chooseSample" style="width:100%;padding:12px;">Explore with sample data</button><button type="button" class="btn btn-outline" data-action="chooseBlank" style="width:100%;padding:12px;">Start blank</button></div><p style="margin:12px 0 0;font-size:12px;color:var(--muted);">Sample data is fictional and clearly labeled. You can change this later in Settings.</p>
 <button type="button" class="btn btn-outline" data-action="openGuide" style="width:100%;margin-top:12px;padding:10px;">❓ How to use</button>
 </div></div><div id="guide-ov" class="overlay-modal" style="z-index:8100;"><div class="overlay-panel" style="width:680px;"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;"><h2 style="margin:0;">How to use Wheel Tracker</h2><button type="button" class="btn btn-outline" data-action="closeGuide" style="padding:4px 10px;">✕</button></div><div id="guide-body"></div></div></div><div id="csv-ov" class="overlay-modal"><div class="overlay-panel"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;"><h2 style="margin:0;">Import trades from CSV</h2><button type="button" class="btn btn-outline" data-action="closeCsvImport">✕</button></div><div id="csv-body"></div></div></div><footer data-id="38">Wheel Tracker · Sample data for demonstration · Not financial advice. No broker access. Your data stays in your browser.</footer> <script>
 /* ═══════════════════════════════════════ */
@@ -241,7 +241,11 @@ var TRADES=[
 function net(t){return (t.cr||0)-(t.db||0);}
 function isPrem(t){return t.type!=='Sale'&&t.type!=='LongCall';}
 /* ═══ COMPUTED — financial aggregates ═══ */
-function ytdNet(){return getPremTrades().reduce(function(s,t){return s+net(t);},0);}
+/* YTD net premium = realized (closed) premium trades whose counted month is in this calendar year.
+   Open trades are pending premium and are left out, so the Dashboard YTD tile, the goal card, Margin
+   and the Performance YTD figure (perfSeries, same filter) all show the same number. */
+function isRealizedPrem(t){return t.outcome!=='Open';}
+function ytdNet(){var y=String(new Date().getFullYear());return getPremTrades().filter(function(t){return isRealizedPrem(t)&&String(tradeMonth(t)).slice(0,4)===y;}).reduce(function(s,t){return s+net(t);},0);}
 function monthNet(m){return getMonthTrades(m).reduce(function(s,t){return s+net(t);},0);}
 
 function monthlyData(){
@@ -319,8 +323,10 @@ function dteBadge(dte){
   return'<span style="background:'+color+'20;color:'+color+';font-size:11px;font-weight:700;padding:2px 7px;border-radius:4px;white-space:nowrap;">'+label+'</span>';
 }
 
-function btcTargetContract(credit){
-  return parseFloat((credit*(1-PROFIT_EXIT_PCT)).toFixed(2));
+function btcTargetContract(credit,contracts){
+  /* credit is the total for the position; the target is per contract. */
+  var n=Math.abs(Number(contracts))||1;
+  return parseFloat(((Number(credit)||0)*(1-PROFIT_EXIT_PCT)/n).toFixed(2));
 }
 
 function closedMonthNet(){
@@ -524,10 +530,10 @@ function freshRows(){
     {n:'Tax estimates (Taxes tab)',how:'Calculated from the trade log + your inputs',src:'Trade log plus the statement totals and rates you enter on the Taxes tab',d:parseExpISO(SNAP.date),max:7,tabs:'Taxes'},
     {n:'Open-position and margin alerts',how:'Automatic',src:'Calculated from the snapshot and prices above',d:parseExpISO(SNAP.date),max:3,tabs:'Dashboard, Margin'},
     {n:'Analyst targets and ratings (oldest stock shown)',how:hasLive()?'Optional analyst_data.js file':(isSamplePortfolioActive()?'Sample data in this file':'Add your own'),src:hasLive()?'Optional analyst_data.js placed next to this HTML file':(isSamplePortfolioActive()?'Sample analyst figures included for demonstration':'Hidden until you add your own or load the sample portfolio'),d:oldestAnalystDate(),max:hasLive()?4:14,tabs:'Forecasts'},
-    {n:'Analyst scorecard (firm grades)',how:hasLive()?'Automatic (PC script)':'Not set up',src:'Graded from stored analyst calls versus stock moves',d:liveAsOf(),max:4,tabs:'Forecasts'},
+    {n:'Analyst scorecard (firm grades)',how:hasLive()?'Optional analyst file':'Not set up',src:'Graded from stored analyst calls versus stock moves',d:liveAsOf(),max:4,tabs:'Forecasts'},
     {n:'Earnings dates and alerts',how:hasLive()?'Optional analyst_data.js file':(isSamplePortfolioActive()?'Sample data in this file':'Add your own'),src:hasLive()?'Optional analyst_data.js placed next to this HTML file':(isSamplePortfolioActive()?'Sample earnings dates — confirm on the company calendar':'Add your own earnings dates'),d:(hasLive()&&liveAsOf()>EARN_VERIFIED)?liveAsOf():EARN_VERIFIED,max:hasLive()?4:14,tabs:'Dashboard, Positions'},
     {n:'Implied volatility (IV)',how:'Manual',src:isSamplePortfolioActive()?'Sample IV figures, or values you type in':'Add your own IV figures',d:wlIvd,max:7,tabs:'Research, Watchlist'},
-    {n:'Wheel scores and new ideas',how:'Calculated from IV, targets, price and earnings',src:'Formula shown on the Research tab; price updates daily, other inputs per rows above',d:RESEARCH_ASOF,max:7,tabs:'Research'},
+    {n:'Wheel scores and new ideas',how:'Calculated from IV, targets, price and earnings',src:'Formula shown on the Research tab; prices update when you use Update Prices; other inputs per rows above',d:RESEARCH_ASOF,max:7,tabs:'Research'},
     {n:'Watchlist notes and star ratings',how:'Manual',src:'Your notes and earlier research',d:null,max:30,tabs:'Watchlist'},
     {n:'Margin interest year-to-date',how:'Manual',src:'Statement through '+MARGIN_INTEREST_YTD.asOf,d:null,max:30,tabs:'Margin'}
   ].map(function(r){
@@ -625,7 +631,7 @@ function renderMonthlyGoalTracker(){
         '<div style="font-size:9px;color:var(--muted);">if they expire this month, worthless</div>'+
       '</div>'+
       '<div style="background:#0d111788;border-radius:7px;padding:10px 12px;">'+
-        '<div style="font-size:9px;color:var(--muted);text-transform:uppercase;letter-spacing:0.5px;margin-bottom:3px;">YTD net premium</div>'+
+        '<div style="font-size:9px;color:var(--muted);text-transform:uppercase;letter-spacing:0.5px;margin-bottom:3px;">YTD net premium · realized</div>'+
         '<div style="font-size:18px;font-weight:700;color:var(--white);">'+m0(ytd)+'</div>'+
         '<div style="font-size:9px;color:var(--muted);">'+(hasGoal?ytdPct.toFixed(0)+'% of YTD goal '+m0(ytdGoal):'set a goal to compare')+'</div>'+
       '</div>'+
@@ -775,7 +781,7 @@ function earningsAlerts(){
     out.push('<div class="alert-box alert-blue">📅 You hold '+q.shares+' '+q.ticker+' shares and it '+(e.rep?'reported <strong>'+fmtD(e.next)+'</strong>; the reaction arrives '+fmtD(reactionDate(e))+'.':'reports <strong>'+earnLabel(e)+'</strong> ('+(days<=0?'today':days+' day'+(days===1?'':'s'))+').')+(cov?' A short call is open against them, which only partly offsets a drop.':' No call is open against them.')+'</div>');
   });
   var age=daysBetween(EARN_VERIFIED,t);
-  if(age>=14)out.push('<div class="alert-box alert-gold">📅 Earnings dates were last checked '+fmtD(EARN_VERIFIED)+' ('+age+' days ago). Ask Copilot to refresh them.</div>');
+  if(age>=14)out.push('<div class="alert-box alert-gold">📅 Earnings dates were last checked '+fmtD(EARN_VERIFIED)+' ('+age+' days ago). Confirm upcoming dates on your broker’s earnings calendar before you trade around them.</div>');
   return out.join('');
 }
 function lossAlerts(){
@@ -825,7 +831,7 @@ function renderEarningsCard(){
     return '<div class="card overflow-x" style="margin-top:12px" id="earnings-card">'+marketEmptyState('📅 Earnings calendar','earnings dates for the tickers you hold or watch')+(rows.length?'<p style="font-size:12px;color:var(--muted);margin:10px 0 0;">Your tickers: '+rows.map(function(r){return r.k;}).join(', ')+'.</p>':'')+'</div>';
   }
   return '<div class="card overflow-x" style="margin-top:12px" id="earnings-card"><h3>📅 Earnings Calendar'+sampleResearchBadge()+'</h3><table><thead><tr><th>Ticker</th><th>You have</th><th>Reports</th><th class="num">In</th><th>Status</th><th class="num">Implied move</th></tr></thead><tbody>'+body+'</tbody></table>'+
-    '<p style="color:var(--muted);font-size:11px;margin-top:8px">'+(isSampleMarketData()?'These earnings dates are sample data for demonstration. ':'')+'AMC = after the close, BMO = before the open. The price reaction to an AMC report arrives the next trading day. Dates checked '+fmtD(EARN_VERIFIED)+'. "Estimated" dates come from data vendors and are not company-confirmed. Implied moves come from options pricing and are not a limit: Intel fell about 28.6% against about 9.4% implied.</p></div>';
+    '<p style="color:var(--muted);font-size:11px;margin-top:8px">'+(isSampleMarketData()?'These earnings dates are sample data for demonstration. ':'')+'AMC = after the close, BMO = before the open. The price reaction to an AMC report arrives the next trading day. '+(EARN_VERIFIED?'Dates checked '+fmtD(EARN_VERIFIED)+'. ':'No earnings dates checked yet. ')+'"Estimated" dates come from data vendors and are not company-confirmed. Implied moves come from options pricing and are not a limit: Intel fell about 28.6% against about 9.4% implied.</p></div>';
 }
 
 
@@ -841,7 +847,7 @@ function renderPositionAlerts(){
     if(!pr||p.type!=='Short Call')continue;
     var dte=calcDTE(p.expiry),gap=p.strike-pr,pct=(gap/pr*100).toFixed(1);
     var cls=gap<0?'alert-red':(dte<=7?'alert-gold':'alert-green');
-    out.push('<div class="alert-box '+cls+'">'+(gap<0?'🔴':'⚠️')+' '+p.ticker+' $'+p.strike+' CC — '+dte+' DTE. '+p.ticker+' at $'+pr.toFixed(2)+' ('+PRICES[p.ticker].d+'), strike is '+(gap<0?Math.abs(gap).toFixed(2)+' ITM':gap.toFixed(2)+' ('+pct+'%) OTM')+'. '+m0(p.credit)+' credit received.</div>');
+    out.push('<div class="alert-box '+cls+'">'+(gap<0?'🔴':'⚠️')+' '+p.ticker+' $'+p.strike+' CC — '+dte+' DTE. '+p.ticker+' at $'+pr.toFixed(2)+' ('+PRICES[p.ticker].d+'), strike is '+(gap<0?Math.abs(gap).toFixed(2)+' ITM':(Math.abs(gap)<0.005?'at the money':gap.toFixed(2)+' ('+pct+'%) OTM'))+'. '+m0(p.credit)+' credit received.</div>');
   }
   return out.join('');
 }
@@ -852,18 +858,18 @@ function renderProfitExitAlerts(){
     if(po.credit<=0)return;
     if(po.mv&&po.mv>po.credit)return; /* losing position: the loss-limit alert covers it */
     var dte=calcDTE(po.expiry);
-    var btc=btcTargetContract(po.credit);
+    var btc=btcTargetContract(po.credit,po.contracts||po.qty);
     var perSh=(btc/100).toFixed(2);
     var alertClass,icon,msg;
     if(dte!==null&&dte<=7){
       alertClass='alert-red';icon='🚨';
-      msg='<strong>'+po.ticker+' '+po.type+' $'+po.strike+' — '+dte+' DTE: HIGH GAMMA RISK.</strong> Final week carries peak gamma exposure. 80% BTC target: <strong>'+(PRIV?'••••':'$'+perSh+'/sh ($'+btc+'/contract)')+'</strong>. Check your broker now — if the option is at or below this price, consider closing immediately.';
+      msg='<strong>'+po.ticker+' '+po.type+' $'+po.strike+' — '+dte+' DTE: HIGH GAMMA RISK.</strong> Final week carries peak gamma exposure. 80% BTC target: <strong>'+(PRIV?'••••':'$'+perSh+'/sh ($'+btc.toFixed(2)+'/contract)')+'</strong>. Check your broker now — if the option is at or below this price, consider closing immediately.';
     }else if(dte!==null&&dte<=14){
       alertClass='alert-gold';icon='⏱';
-      msg='<strong>'+po.ticker+' '+po.type+' $'+po.strike+' — '+dte+' DTE: Entering 80% exit zone.</strong> Set a GTC buy-to-close limit at <strong>'+(PRIV?'••••':'$'+perSh+'/sh ($'+btc+'/contract)')+'</strong> now for automatic exit. Expires '+po.expiry+'.';
+      msg='<strong>'+po.ticker+' '+po.type+' $'+po.strike+' — '+dte+' DTE: Entering 80% exit zone.</strong> Set a GTC buy-to-close limit at <strong>'+(PRIV?'••••':'$'+perSh+'/sh ($'+btc.toFixed(2)+'/contract)')+'</strong> now for automatic exit. Expires '+po.expiry+'.';
     }else{
       alertClass='alert-blue';icon='📋';
-      msg='<strong>'+po.ticker+' '+po.type+' $'+po.strike+' — '+(dte!==null?dte+' DTE':po.expiry)+'.</strong> 80% profit BTC target: <strong>'+(PRIV?'••••':'$'+perSh+'/sh ($'+btc+'/contract)')+'</strong>. Consider placing a GTC limit buy at this price now so the exit is automatic.';
+      msg='<strong>'+po.ticker+' '+po.type+' $'+po.strike+' — '+(dte!==null?dte+' DTE':po.expiry)+'.</strong> 80% profit BTC target: <strong>'+(PRIV?'••••':'$'+perSh+'/sh ($'+btc.toFixed(2)+'/contract)')+'</strong>. Consider placing a GTC limit buy at this price now so the exit is automatic.';
     }
     html.push('<div class="alert-box '+alertClass+'">'+icon+' '+msg+'</div>');
   });
@@ -879,7 +885,7 @@ function renderExpirationCalendar(){
   return sorted.map(function(po){
     var dte=calcDTE(po.expiry);
     var color=dteColor(dte);
-    var btc=po.credit>0?btcTargetContract(po.credit):0;
+    var btc=po.credit>0?btcTargetContract(po.credit,po.contracts||po.qty):0;
     var perSh=(btc/100).toFixed(2);
     var barPct=(dte!==null&&dte>=0)?Math.max(3,Math.min(100,(dte/30)*100)):3;
     var urgencyTag='';
@@ -944,7 +950,7 @@ function saveData(){
       watchlist:WATCHLIST,
       _saved:todayISO(),
       margint:MARGIN_INT,
-      _v:'v10',_seedV:SEED_V
+      _v:'v10',_seedV:SEED_V,_sampleShift:(typeof WT_SAMPLE_SHIFT!=='undefined'?WT_SAMPLE_SHIFT:0)
     }));
   }catch(e){console.warn('saveData failed:',e);}
 }
@@ -1031,7 +1037,7 @@ function guideBodyHtml(){
     '<h3 style="margin:16px 0 6px;font-size:15px;">2. Add trades</h3>'+
     '<p style="margin:0 0 10px;color:var(--muted);">Open the <strong style="color:var(--white);">Trade Log</strong> and use Add Trade. Log cash-secured puts, covered calls, assignments, and share sales as you make them.</p>'+
     '<h3 style="margin:16px 0 6px;font-size:15px;">3. Import a broker CSV</h3>'+
-    '<p style="margin:0 0 10px;color:var(--muted);">Use the <strong style="color:var(--white);">CSV</strong> button (or Settings). The app guesses columns; you can fix the mapping, preview every row, then append or replace. Replace also clears the sample watchlist. This is for a broker trade file, not a backup of this app.</p>'+
+    '<p style="margin:0 0 10px;color:var(--muted);">Use the <strong style="color:var(--white);">CSV</strong> button (or Settings). The app guesses columns; you can fix the mapping, preview every row, then append or replace. Replace also clears the sample watchlist, positions, shares, prices and account snapshot. This is for a broker trade file, not a backup of this app.</p>'+
     '<h3 style="margin:16px 0 6px;font-size:15px;">4. Cost-basis ledger</h3>'+
     '<p style="margin:0 0 10px;color:var(--muted);">After a put is assigned, the Dashboard ledger shows assignment price, put premium, later call credits, adjusted basis per share, and P/L at the price you enter under Update Prices. Adjusted basis already includes those option credits — do not add them again. This is an economic tracker, not a tax-lot report.</p>'+
     '<h3 style="margin:16px 0 6px;font-size:15px;">5. Set a premium goal</h3>'+
@@ -1089,6 +1095,13 @@ function loadData(){
         if(d.watchlist&&Array.isArray(d.watchlist))WATCHLIST=d.watchlist;
         if(Array.isArray(d.margint))MARGIN_INT=d.margint;
       }
+      /* A sample book saved on an earlier day: move its sample rows by the weeks since then. */
+      var dShift=(typeof WT_SAMPLE_SHIFT!=='undefined'?WT_SAMPLE_SHIFT:0)-(Number(d._sampleShift)||0);
+      if(dShift&&isSamplePortfolioActive()){
+        TRADES.forEach(function(t){if(/^d\d+$/.test(String(t.id||'')))wtShiftDates(t,dShift);});
+        POSITIONS.forEach(function(p){if(/^Sample/.test(String(p.notes||'')))wtShiftDates(p,dShift);});
+        saveData();
+      }
     }else if(!isFirstRun()){
       saveData();
     }
@@ -1114,7 +1127,9 @@ function importData(){
         saveData();
         noteDataChange();
         showTab(currentTab);
-        showToast('✅ Imported '+TRADES.length+' trades successfully!');
+        var _wtRestored=wtRestoreSettings(d);
+        if(_wtRestored){saveData();showToast('✅ Imported '+TRADES.length+' trades plus '+_wtRestored+' saved settings, notes and checklists. Reloading…');setTimeout(function(){location.reload();},900);}
+        else showToast('✅ Imported '+TRADES.length+' trades successfully!');
       }catch(err){showToast('❌ Import failed: '+err.message);}
     };
     reader.readAsText(file);
@@ -1141,6 +1156,14 @@ function isSamplePortfolioActive(){
   return true;
 }
 function syncSampleBanner(){
+  /* The page footer names the sample only while the sample portfolio is loaded (not after a
+     blank start or a CSV Replace). */
+  var foot=typeof document!=='undefined'&&document.querySelector?document.querySelector('footer'):null;
+  if(foot&&foot.textContent.indexOf('Wheel Tracker · ')===0){
+    foot.textContent=isSamplePortfolioActive()
+      ?'Wheel Tracker · Sample data for demonstration · Not financial advice. No broker access. Your data stays in your browser.'
+      :'Wheel Tracker · Not financial advice. No broker access. Your data stays in your browser.';
+  }
   var ban=document.getElementById('sample-banner');
   if(!ban)return;
   ban.style.display=isSamplePortfolioActive()?'block':'none';
@@ -1487,8 +1510,17 @@ function nextId(){
 }
 function applyCsvImport(previewRows, mode){
   if(mode==='replace'){
+    var wasSample=isSamplePortfolioActive();
     TRADES=[];
     WATCHLIST=[];
+    if(wasSample){
+      /* Replace drops everything that came with the sample: positions, shares, prices, cash adjustments
+         and the sample account snapshot. Clear All Saved Data in Settings brings the sample back. */
+      captureSeed();
+      POSITIONS=[];EQUITIES=[];MARGIN_INT=[];CASH_ADJ=[];PRICES={};
+      SNAP={date:todayISO(),iso:'',liq:0,equity:0,longMkt:0,margin:0,shortOpt:0,maint:0,bp:0,eqPct:0,loginExp:''};
+      try{localStorage.removeItem('wt_snap');localStorage.removeItem('wt_snap_gen');localStorage.removeItem('wt_prices');}catch(e){}
+    }
     try{localStorage.setItem('wt_sample','0');}catch(e){}
   }
   var added=0;
@@ -1603,7 +1635,7 @@ function renderCsvModal(){
     if(!csvState.preview)return;
     var n=csvState.preview.rows.filter(function(x){return x.ok;}).length;
     if(!n){showToast('❌ No valid rows to import');return;}
-    if(csvState.mode==='replace'&&!window.confirm('Replace all trades in this browser with the '+n+' valid CSV row'+(n===1?'':'s')+'?'))return;
+    if(csvState.mode==='replace'&&!window.confirm('Replace all trades in this browser with the '+n+' valid CSV row'+(n===1?'':'s')+'?'+(isSamplePortfolioActive()?' This also removes the sample positions, shares, prices and account snapshot.':'')))return;
     var added=applyCsvImport(csvState.preview.rows,csvState.mode);
     closeCsvImport();
     showTab(currentTab||'tradelog');
@@ -1634,7 +1666,7 @@ var LESSONS=[
 function renderRoadmap(){
   var pane=document.getElementById('pane-roadmap');
   var cols=[['next','Next up','var(--blue)'],['backlog','Backlog','var(--muted)'],['parked','Parked','#e3b341'],['blocked','Blocked by platform','var(--red)'],['done','Done','var(--green)']];
-  var html=['<h2>🗺️ Roadmap & Lessons</h2><p style="color:var(--muted);font-size:12px;margin-bottom:12px">A running list. Ask Copilot to add, move or finish items.</p>'];
+  var html=['<h2>🗺️ Roadmap & Lessons</h2><p style="color:var(--muted);font-size:12px;margin-bottom:12px">A running list of improvements and lessons. Edit these in the source when you ship an update.</p>'];
   cols.forEach(function(c){
     var items=ROADMAP.filter(function(r){return r.s===c[0];});
     if(!items.length)return;
@@ -1644,53 +1676,25 @@ function renderRoadmap(){
   html.push('<div class="card"><h3>📓 Lessons log</h3>'+LESSONS.map(function(l){return '<div style="margin-bottom:10px"><div style="font-size:12px;color:var(--muted)">'+l.d+'</div><div style="color:var(--white);font-weight:600">'+l.t+'</div><div style="font-size:13px">'+l.n+'</div></div>';}).join('')+'</div>');
   pane.innerHTML=html.join('');
 }
-/* ═══ ASK COPILOT — builds a full summary to paste into chat ═══ */
-function buildContextPack(q){
-  var L=[],t=todayISO();
-  L.push('WHEEL TRACKER SNAPSHOT — '+t+' (snapshot as of '+SNAP.date+')');
-  L.push('Strategy: sell covered calls and cash-secured puts (wheel) for modest, steady premium. Goal about $'+(ACCOUNT.goal||0)+' a month in premium. Prefer stocks with good premium and analyst price targets above the current price. Stay within available capital; use margin only on purpose.');
-  var cn=closedMonthNet(),pc=pendingPositionCredit();
-  L.push(curMonthLabel()+' premium: closed '+Math.round(cn)+', open positions '+Math.round(pc)+' (if all expire worthless), goal '+(ACCOUNT.goal||0)+'. YTD net premium '+Math.round(ytdNet())+'.');
-  L.push('Account: value '+Math.round(SNAP.liq)+', equity '+Math.round(SNAP.equity)+' ('+SNAP.eqPct+'%), margin loan '+Math.round(SNAP.margin)+' ('+(SNAP.equity?Math.round(SNAP.margin/SNAP.equity*100):0)+'% of equity), maintenance requirement '+Math.round(SNAP.maint)+', buying power '+Math.round(SNAP.bp)+'. My limits: loan up to 20% of equity green, 35% yellow, above is red.');
-  L.push('Shares: '+EQUITIES.map(function(e){var p=PRICES[e.ticker];return e.ticker+' '+e.shares+' @ cost '+e.cost.toFixed(2)+(p?' (now '+p.p.toFixed(2)+', '+(p.prev?((p.p-p.prev)/p.prev*100).toFixed(1)+'% on '+p.d:p.d)+')':'');}).join('; '));
-  L.push('Open options: '+(POSITIONS.length?POSITIONS.map(function(p){var pr=PRICES[p.ticker]?PRICES[p.ticker].p:0;var ex=parseExpISO(p.expiry);var dte=ex?daysBetween(t,ex):'?';var put=p.type==='Short Put';var dist=pr?((put?(pr-p.strike):(p.strike-pr))/pr*100).toFixed(1):'?';return p.ticker+' $'+p.strike+' '+(put?'put':'call')+' exp '+p.expiry+' ('+dte+' days), credit '+Math.round(p.credit)+(p.mv?', costs about '+Math.round(p.mv)+' to close':'')+', strike '+dist+'% '+(put?'below':'above')+' price';}).join('; '):'none'));
-  var ear=[];Object.keys(EARNINGS).forEach(function(k){var e=EARNINGS[k];if(e.next)ear.push(k+' '+e.next+' '+(e.time||'')+(e.conf?' confirmed':' estimated')+(e.move?' implied move ±'+e.move+'%':''));});
-  L.push('Earnings dates (checked '+EARN_VERIFIED+'): '+ear.join('; ')+'.');
-  var al=stripTags(earningsAlerts()+lossAlerts()+moveAlerts()+marginAlert());
-  if(al)L.push('Current app alerts: '+al);
-  L.push('Recent trades: '+TRADES.slice(-8).map(function(x){return x.d+' '+x.ticker+' '+x.type+' '+x.strike+' exp '+x.exp+' '+x.outcome+' net '+Math.round(net(x));}).join('; '));
-  L.push('Rules I follow: close around 80% of max profit; favor 14-21 days to expiry; avoid holding options through earnings unless deliberate; review a short option when it costs 2x the premium collected. Lesson: an earnings move can be much larger than the implied move, so plan the exit before you sell.');
-  L.push('QUESTION: '+(q||'(none)'));
-  L.push('Please use the latest market news and analyst changes from the web, say what you could not verify, and explain steps simply. This is for tracking, not financial advice.');
-  return L.join('\n');
-}
-function askCopilot(){
-  var old=document.getElementById('ask-ov');if(old&&old.parentNode)old.parentNode.removeChild(old);
-  var ov=document.createElement('div');ov.id='ask-ov';
-  ov.style.cssText='position:fixed;left:0;top:0;right:0;bottom:0;background:rgba(0,0,0,.7);z-index:9999;display:flex;align-items:center;justify-content:center;padding:12px';
-  ov.innerHTML='<div class="card" style="max-width:640px;width:100%;max-height:90vh;overflow:auto"><h3>💬 Copy a portfolio summary</h3>'+
-    '<p style="color:var(--muted);font-size:12px;margin-bottom:8px">The app cannot run a chat itself. This builds a full summary of your positions, margin, earnings dates and rules, copies it, and you paste it into Copilot chat, which can also search the web. The summary includes dollar amounts even if Hide $ is on, so do not share it with others.</p>'+
-    '<textarea id="ask-q" rows="3" placeholder="e.g. Should I close my open put before earnings?" style="width:100%"></textarea>'+
-    '<div style="margin:8px 0"><button class="btn btn-blue" data-action="askBuild">Build &amp; copy</button> <button class="btn btn-outline" data-action="askClose">Close</button></div>'+
-    '<textarea id="ask-out" rows="10" readonly style="width:100%;font-size:11px"></textarea></div>';
-  document.body.appendChild(ov);
-}
-function askBuild(){
-  var q=document.getElementById('ask-q'),o=document.getElementById('ask-out');if(!o)return;
-  var txt=buildContextPack(q?q.value:'');o.value=txt;
-  var done=function(){showToast('✅ Copied. Paste it into Copilot chat.');};
-  try{
-    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,function(){o.select();showToast('Select all and copy the text below.');});}
-    else{o.select();document.execCommand('copy');done();}
-  }catch(e){o.select();showToast('Select all and copy the text below.');}
-}
-function askClose(){var ov=document.getElementById('ask-ov');if(ov&&ov.parentNode)ov.parentNode.removeChild(ov);}
 
 /* ═══ UI HELPERS ═══ */
+function wtToastMoneySpan(n){
+  n=Number(n)||0;
+  var s=document.createElement('span'),abs=Math.round(Math.abs(n)).toLocaleString('en-US');
+  if(typeof PRIV!=='undefined'&&PRIV){s.style.color='var(--muted)';s.textContent='$••••';}
+  else if(n>=0){s.style.color='var(--green)';s.textContent='$'+abs;}
+  else{s.style.color='var(--red)';s.textContent='($'+abs+')';}
+  return s;
+}
 function showToast(msg){
   var d=document.createElement('div');
   d.className='toast';
-  d.textContent=msg;
+  if(Array.isArray(msg)){
+    msg.forEach(function(part){
+      if(part&&typeof part==='object'&&Object.prototype.hasOwnProperty.call(part,'money'))d.appendChild(wtToastMoneySpan(part.money));
+      else d.appendChild(document.createTextNode(part==null?'':String(part)));
+    });
+  }else d.textContent=msg==null?'':String(msg);
   document.body.appendChild(d);
   setTimeout(function(){d.remove();},3000);
 }
@@ -1729,6 +1733,8 @@ function openExpMonth(t){
 }
 function tradeMonth(t){
   if(t.outcome==='Open'){var m=openExpMonth(t);if(m)return m;}
+  /* Expired/Assigned with no close date: count it in the expiry month, where it sat while open. */
+  if(!t.cd&&(t.outcome==='Expired'||t.outcome==='Assigned')){var m2=openExpMonth(t);if(m2)return m2;}
   var d=(t.cd&&t.outcome!=='Open')?t.cd:t.d;return d?d.slice(0,7):'';
 }
 function getMonthTrades(ym){if(!_tradeCache.byMonth[ym])_tradeCache.byMonth[ym]=TRADES.filter(function(t){return isPrem(t)&&tradeMonth(t)===ym;});return _tradeCache.byMonth[ym];}
@@ -1879,7 +1885,8 @@ function renderDashboard(){
   var goal=ACCOUNT.goal;
   var pct=goal?Math.min(100,Math.max(0,(octNet/goal)*100)):0;
   var premTrades=getPremTrades();
-  var closedCount=premTrades.filter(function(t){return t.outcome!=='Open';}).length;
+  var _ytdYear=String(new Date().getFullYear()),_ytdTrades=premTrades.filter(function(t){return String(tradeMonth(t)).slice(0,4)===_ytdYear;});
+  var closedCount=_ytdTrades.filter(function(t){return t.outcome!=='Open';}).length,openYtdCount=_ytdTrades.length-closedCount;
 
   var eqRows=[];
   for(var i=0;i<EQUITIES.length;i++){
@@ -1888,7 +1895,7 @@ function renderDashboard(){
     var mkt=eq.shares*pr;
     var unreal=mkt-(eq.shares*eq.cost);
     var unrealPct=(unreal/(eq.shares*eq.cost))*100;
-    eqRows.push('<tr><td><strong style="color:var(--white)">'+eq.ticker+'</strong></td><td>'+eq.co+'</td><td class="num">'+eq.shares+'</td><td class="num">'+m0(eq.cost)+'</td><td class="num">$'+Math.round(pr).toLocaleString('en-US')+'</td><td class="num">'+fcp(mkt)+'</td><td class="num">'+fc(unreal)+'</td><td class="num" style="color:'+(unrealPct>=0?'var(--green)':'var(--red)')+'">'+(unrealPct>=0?'+':'')+unrealPct.toFixed(1)+'%</td></tr>');
+    eqRows.push('<tr><td><strong style="color:var(--white)">'+eq.ticker+'</strong></td><td>'+eq.co+'</td><td class="num">'+eq.shares+'</td><td class="num">'+m0(eq.cost)+'</td><td class="num">'+(pr>0?'$'+Math.round(pr).toLocaleString('en-US'):'<span style="color:var(--muted)" title="No price yet. Add one under Update Prices.">—</span>')+'</td><td class="num">'+(pr>0?fcp(mkt):'—')+'</td><td class="num">'+(pr>0?fc(unreal):'—')+'</td>'+(pr>0?'<td class="num" style="color:'+(unrealPct>=0?'var(--green)':'var(--red)')+'">'+(unrealPct>=0?'+':'')+unrealPct.toFixed(1)+'%</td>':'<td class="num" style="color:var(--muted)" title="No price yet. Add one under Update Prices.">—</td>')+'</tr>');
   }
 
   var posRows=[];
@@ -1903,7 +1910,7 @@ function renderDashboard(){
     '<h2>📊 Dashboard</h2>'+renderMonthlyGoalTracker()+renderCostBasisLedger()+
     '<div class="kpi-grid">'+
       '<div class="kpi-card"><div class="kpi-val">'+fcp(estAccount().total)+'</div><div class="kpi-label">Account Value · Snapshot '+SNAP.date+' · margin loan '+fcp(SNAP.margin)+' · maint. req '+fcp(SNAP.maint)+'</div></div>'+
-      '<div class="kpi-card"><div class="kpi-val">'+fc(ytd)+'</div><div class="kpi-label">YTD Net Premium · '+closedCount+' closed trades</div></div>'+
+      '<div class="kpi-card"><div class="kpi-val">'+fc(ytd)+'</div><div class="kpi-label">YTD Net Premium · realized · '+closedCount+' closed trade'+(closedCount===1?'':'s')+'</div></div>'+
       '<div class="kpi-card"><div class="kpi-val">'+fc(octNet)+'</div><div class="kpi-label">'+curMonthLabel()+' Premium</div></div>'+
       '<div class="kpi-card"><div class="kpi-label" style="margin-bottom:6px">Monthly Goal Progress</div><div style="display:flex;justify-content:space-between;font-size:12px;color:var(--white);"><span>'+fc(octNet)+'</span><span>Goal: '+m0(goal)+'/mo</span></div><div class="progress-track"><div class="progress-fill" style="width:'+pct+'%"></div></div><div style="font-size:11px;color:var(--muted);text-align:right">'+pct.toFixed(0)+'%</div></div>'+
     '</div>'+
@@ -2228,7 +2235,7 @@ function perfSeries(){
   return keys.map(function(m){
     var mi=parseInt(m.slice(5),10)-1,label=multi?(MN[mi]+" '"+m.slice(2,4)):MN[mi];
     if(!HIST.some(function(x){return x.m===m;})){
-      var mt=getMonthTrades(m);
+      var mt=getMonthTrades(m).filter(isRealizedPrem);
       return {m:m,label:label,val:mt.reduce(function(s,t){return s+net(t);},0),n:mt.length,w:mt.filter(function(t){return net(t)>0;}).length,
         cr:mt.reduce(function(s,t){return s+(t.cr||0);},0),db:mt.reduce(function(s,t){return s+(t.db||0);},0)};
     }
@@ -2268,7 +2275,7 @@ function renderPerformance(){
   pane.innerHTML=
     '<h2>📈 Performance</h2>'+rangeBtns+histNote+
     '<div class="grid-3" style="margin-bottom:16px;">'+
-      '<div class="card"><div style="color:var(--muted);font-size:11px;text-transform:uppercase;margin-bottom:4px;">'+(perfRange==='ytd'?'YTD':rl)+' Net Premium</div><div style="font-size:22px;font-weight:700;">'+fc(ytd)+'</div></div>'+
+      '<div class="card"><div style="color:var(--muted);font-size:11px;text-transform:uppercase;margin-bottom:4px;">'+(perfRange==='ytd'?'YTD':rl)+' Net Premium · realized</div><div style="font-size:22px;font-weight:700;">'+fc(ytd)+'</div></div>'+
       '<div class="card"><div style="color:var(--muted);font-size:11px;text-transform:uppercase;margin-bottom:4px;">Best Month</div><div style="font-size:22px;font-weight:700;">'+fc(best.val)+'</div><div style="color:var(--muted);font-size:11px;">'+best.label+'</div></div>'+
       '<div class="card"><div style="color:var(--muted);font-size:11px;text-transform:uppercase;margin-bottom:4px;">Worst Month</div><div style="font-size:22px;font-weight:700;">'+fc(worstVal)+'</div><div style="color:var(--muted);font-size:11px;">'+worstLabel+'</div></div>'+
       '<div class="card"><div style="color:var(--muted);font-size:11px;text-transform:uppercase;margin-bottom:4px;">Win Rate</div><div style="font-size:22px;font-weight:700;color:var(--green)">'+winRate.toFixed(0)+'%</div><div style="color:var(--muted);font-size:11px;">'+wins+'/'+total+' trades</div></div>'+
@@ -2390,7 +2397,7 @@ function renderFinder(){
 
   pane.innerHTML=
     '<h2>🔍 Wheel Trade Finder</h2>'+
-    '<div class="info-box" style="margin-bottom:16px;">Enter parameters below, then ask Copilot in chat for an AI analysis — copy the context with one click.</div>'+
+    '<div class="info-box" style="margin-bottom:16px;">Enter parameters below, then copy the context with one click if you want to review it elsewhere.</div>'+
     '<div class="card">'+
       '<div class="form-row">'+
         '<div class="form-group"><label>Ticker</label><input type="text" id="fi-ticker" value="AAPL"></div>'+
@@ -2406,7 +2413,7 @@ function renderFinder(){
     '</div>'+
     '<div class="card">'+
       '<h3>Analysis Notes</h3>'+
-      '<p style="color:var(--muted);font-size:12px;margin-bottom:8px;">Paste Copilot\'s analysis here to save it</p>'+
+      '<p style="color:var(--muted);font-size:12px;margin-bottom:8px;">Paste analysis here to save it</p>'+
       '<textarea id="finder-notes" rows="6" placeholder="Paste analysis here...">'+savedNotes+'</textarea>'+
     '</div>';
 
@@ -2421,7 +2428,7 @@ function copyFinderContext(){
   var dte=document.getElementById('fi-dte').value||'30';
   var otm=document.getElementById('fi-otm').value||'5';
   var cap=document.getElementById('fi-cap').value||'25000';
-  var eq=(EQUITIES||[]).map(function(e){var p=PRICES[e.ticker];return e.ticker+' '+e.shares+'sh (cost $'+e.cost.toFixed(2)+(p?', now $'+p.p.toFixed(2):'')+')';}).join(', ')||'none';
+  var eq=(EQUITIES||[]).map(function(e){var p=PRICES[e.ticker];return e.ticker+' '+(Number(e.shares)||0)+'sh (cost $'+(Number(e.cost)||0).toFixed(2)+(p&&Number(p.p)>0?', now $'+Number(p.p).toFixed(2):', no price yet')+')';}).join(', ')||'none';
   var ctx='Wheel Trade Analysis Request (sample or user data as shown in the app):\nTicker: '+ticker+', Strategy: '+strat+', Target Premium: $'+prem+', DTE: '+dte+' days, OTM: '+otm+'%\nCapital to deploy: $'+cap+'\nCurrent holdings: '+eq+'\nYTD net premium: $'+ytdNet().toFixed(2)+'\nPlease suggest specific strikes, expiry dates, risk assessment, and alternatives. Not financial advice.';
   navigator.clipboard.writeText(ctx).then(function(){showToast('✅ Context copied! Paste it into any notes or chat tool you use.');});
 }
@@ -2506,10 +2513,10 @@ function renderResearch(){
         '<span style="color:var(--muted)">Est. Monthly: <span style="color:var(--green)">'+s.premRange+'</span></span>'+
       '</div>'+
       '<div style="background:rgba(88,166,255,0.06);border:1px solid rgba(88,166,255,0.15);border-radius:6px;padding:10px;margin-bottom:8px;font-size:12px;">'+
-        '<strong style="color:var(--blue)">CSP Entry:</strong> '+s.csp.otm+'% OTM = strike ~$'+cspStrike+'. 30 DTE = '+s.csp.prem+' premium.'+
+        '<strong style="color:var(--blue)">CSP Entry:</strong> '+(pr>0?s.csp.otm+'% OTM = strike ~$'+cspStrike+'. 30 DTE = '+s.csp.prem+' premium.':'Add a price under Update Prices to see a strike and premium.')+
       '</div>'+
       '<div style="background:rgba(57,211,83,0.06);border:1px solid rgba(57,211,83,0.15);border-radius:6px;padding:10px;margin-bottom:10px;font-size:12px;">'+
-        '<strong style="color:var(--green)">CC Strategy:</strong> '+s.cc.otm+'% OTM = strike ~$'+ccStrike+'. '+s.cc.prem+' premium for 30 DTE.'+
+        '<strong style="color:var(--green)">CC Strategy:</strong> '+(pr>0?s.cc.otm+'% OTM = strike ~$'+ccStrike+'. '+s.cc.prem+' premium for 30 DTE.':'Add a price under Update Prices to see a strike and premium.')+
       '</div>'+
       '<div style="font-size:12px;margin-bottom:8px;">'+
         '<span style="color:var(--muted)">Analyst Target: </span><span style="color:var(--green)">$'+s.target+'</span>'+
@@ -2531,7 +2538,7 @@ function renderResearch(){
     '</div>'+
     '<div class="card" style="margin-top:12px;">'+
       '<h3>AI Analysis Notes</h3>'+
-      '<textarea id="research-notes" rows="5" placeholder="Paste Copilot\'s research analysis here...">'+savedNotes+'</textarea>'+
+      '<textarea id="research-notes" rows="5" placeholder="Paste research analysis here...">'+savedNotes+'</textarea>'+
     '</div>';
 
   document.getElementById('research-copy-btn').addEventListener('click',copyResearchContext);
@@ -2540,9 +2547,9 @@ function renderResearch(){
 
 function copyResearchContext(){
   var E=estAccount();
-  var eq=(EQUITIES||[]).map(function(e){var p=PRICES[e.ticker];return e.ticker+' '+e.shares+'sh (cost $'+e.cost.toFixed(2)+(p?', now $'+p.p.toFixed(2):'')+')';}).join(', ')||'none';
+  var eq=(EQUITIES||[]).map(function(e){var p=PRICES[e.ticker];return e.ticker+' '+(Number(e.shares)||0)+'sh (cost $'+(Number(e.cost)||0).toFixed(2)+(p&&Number(p.p)>0?', now $'+Number(p.p).toFixed(2):', no price yet')+')';}).join(', ')||'none';
   var op=(POSITIONS||[]).map(function(p){return p.ticker+' '+p.type+' $'+p.strike+' exp '+p.expiry+' credit $'+(p.credit||0);}).join(', ')||'none';
-  var wl=(WATCHLIST||[]).map(function(w){var p=PRICES[w.ticker];return w.ticker+(p?' ($'+p.p+')':'');}).join(', ')||'none';
+  var wl=(WATCHLIST||[]).map(function(w){var p=PRICES[w.ticker];return w.ticker+(p&&Number(p.p)>0?' ($'+Number(p.p).toFixed(2)+')':'');}).join(', ')||'none';
   var ctx='Portfolio Context for Wheel Analysis:\nAccount value: $'+Math.round(E.total)+' | Margin loan: $'+Math.round(Math.abs(E.cash))+'\nEquities: '+eq+'\nOpen options: '+op+'\nYTD net premium: $'+ytdNet().toFixed(2)+' | Goal: $'+(ACCOUNT.goal||0)+'/mo\nWatchlist: '+wl+'\nThis may include sample data. Not financial advice.';
   navigator.clipboard.writeText(ctx).then(function(){showToast('✅ Portfolio context copied!');});
 }
@@ -2564,7 +2571,7 @@ function renderForecasts(){
       staleHtml='<div style="background:rgba(227,179,65,0.08);border-left:3px solid var(--gold);border-radius:6px;padding:12px 16px;margin-bottom:14px;">'+
         '<strong style="color:var(--gold);">⚠️ Stale Analyst Data ('+stale.length+' ticker'+(stale.length>1?'s':'')+')</strong>'+
         '<p style="margin:6px 0 0;font-size:13px;color:var(--text);">Targets for <strong>'+stale.join(', ')+'</strong> have not been verified in '+STALE_DAYS+'+ days. '+
-        'Ask Copilot: <em>"Please refresh analyst price targets for all tickers and update the app."</em></p></div>';
+        'Refresh analyst targets from your own source, then update prices in the app.</em></p></div>';
     }
     var newTargets=getNewTargetAlerts();
     var newTargetHtml='';
@@ -2623,7 +2630,7 @@ function renderForecasts(){
           '<div style="display:flex;align-items:center;gap:6px;">'+
             '<span style="background:'+cColor+'18;color:'+cColor+';border-radius:4px;padding:2px 9px;font-size:11px;font-weight:600;">'+at.consensus+'</span>'+
             staleTag+'</div></div>'+
-        '<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:4px;">'+
+        '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-bottom:4px;">'+
           '<div style="background:#0d111788;border-radius:7px;padding:10px 12px;">'+
             '<div style="font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:0.5px;margin-bottom:3px;">Current</div>'+
             '<div style="font-size:19px;font-weight:700;color:var(--white);">$'+pr.toFixed(2)+'</div></div>'+
@@ -2687,7 +2694,7 @@ function renderReview(){
   var checks=[
     'Reviewed all open positions for risks',
     'Checked upcoming expirations',
-    'Updated price data via 📝 button or Copilot',
+    'Updated price data via the Update Prices button',
     'Identified next trade candidates',
     'Reviewed account vs monthly premium goal'
   ];
@@ -2726,10 +2733,10 @@ function renderReview(){
     '</div>'+
 
     '<div class="card">'+
-      '<h3 style="color:var(--blue);">💬 Get AI Weekly Review from Copilot</h3>'+
-      '<div class="info-box" style="margin-bottom:12px;">Copy your portfolio context and paste into Copilot chat for a comprehensive AI-generated weekly review.</div>'+
+      '<h3 style="color:var(--blue);">💬 Weekly review notes</h3>'+
+      '<div class="info-box" style="margin-bottom:12px;">Copy your portfolio context if you want an outside weekly review, then paste any notes back here.</div>'+
       '<button class="btn btn-blue" id="review-copy-btn" style="margin-bottom:12px;">📋 Copy Weekly Context</button>'+
-      '<textarea id="review-ai-result" rows="5" placeholder="Paste Copilot\'s weekly review here to save it.">'+savedResult+'</textarea>'+
+      '<textarea id="review-ai-result" rows="5" placeholder="Paste a weekly review here to save it.">'+savedResult+'</textarea>'+
     '</div>';
 
   // Attach event listeners
@@ -2823,7 +2830,7 @@ function renderSettings(){
       '<div style="font-size:13px;line-height:1.8;color:var(--text);">'+
         '<p><strong>📝 Prices:</strong> Update them with the Update Prices button. This file does not fetch live quotes or log in to a broker.</p>'+
         '<p style="margin-top:8px;"><strong>💾 Your data:</strong> Trades, notes, and preferences stay in this browser (localStorage). Use Export and Import to move or back up a JSON file.</p>'+
-        '<p style="margin-top:8px;"><strong>📋 Copy Context:</strong> Tabs with a Copy Context or Ask button package a summary you can paste into any notes or chat tool.</p>'+
+        '<p style="margin-top:8px;"><strong>📋 Copy Context:</strong> Tabs with a Copy Context button (Finder, Research, Review) package a summary you can paste into your own notes.</p>'+
         '<p style="margin-top:8px;"><strong>📄 CSV import:</strong> The CSV button maps a broker trade file (or the included sample-trades.csv) into the trade log. You preview and confirm before anything is saved. No broker login is included.</p>'+
       '</div>'+
     '</div>'+
@@ -2857,6 +2864,38 @@ function savePrefs(){
 }
 
 /* ═══ DATA I/O — export / import / clear ═══ */
+/* Export All Data also carries browser-only settings (tax settings, notes, checklists, goal and
+   benchmark entries). Everything under the wt_ prefix except the trade book itself, which the
+   export already holds, and test/probe keys. */
+var WT_SETTINGS_SKIP={wt_data:1,wt_probe:1,wt_test_seeded:1};
+function wtCollectSettings(){
+  var out={};
+  try{
+    for(var i=0;i<localStorage.length;i++){
+      var k=localStorage.key(i);
+      if(!k||k.indexOf('wt_')!==0||WT_SETTINGS_SKIP[k]||/token|secret|password/i.test(k))continue;
+      out[k]=localStorage.getItem(k);
+    }
+  }catch(e){}
+  return out;
+}
+function wtRestoreSettings(d){
+  var n=0;
+  if(d&&Array.isArray(d.margint)&&typeof MARGIN_INT!=='undefined')MARGIN_INT=d.margint;
+  var s=d&&d.settings;
+  if(!s||typeof s!=='object')return 0;
+  try{
+    Object.keys(s).forEach(function(k){
+      if(k.indexOf('wt_')!==0||WT_SETTINGS_SKIP[k]||/token|secret|password/i.test(k)||typeof s[k]!=='string')return;
+      localStorage.setItem(k,s[k]);n++;
+    });
+  }catch(e){}
+  return n;
+}
+function wtLocalDateStamp(d){
+  d=d||new Date();
+  return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+}
 function exportData(){
   var data={
     trades:TRADES,
@@ -2865,13 +2904,15 @@ function exportData(){
     equities:EQUITIES,
     positions:POSITIONS,
     account:ACCOUNT,
+    margint:(typeof MARGIN_INT!=='undefined'?MARGIN_INT:[]),
+    settings:wtCollectSettings(),
     exported:new Date().toISOString()
   };
   var blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});
   var url=URL.createObjectURL(blob);
   var a=document.createElement('a');
   a.href=url;
-  a.download='wheel-tracker-export-'+new Date().toISOString().slice(0,10)+'.json';
+  a.download='wheel-tracker-export-'+wtLocalDateStamp()+'.json';
   a.click();
   URL.revokeObjectURL(url);
   markBackupExported();
@@ -2982,9 +3023,6 @@ document.addEventListener('click',function(e){
       else if(a==='chooseBlank')chooseStartBlank();
       else if(a==='closeWelcome')hideWelcome();
       else if(a==='togglePrivacy')togglePrivacy();
-      else if(a==='askCopilot')askCopilot();
-      else if(a==='askBuild')askBuild();
-      else if(a==='askClose')askClose();
       else if(a==='dismissTargetAlerts')dismissTargetAlerts();
       return;
     }
@@ -2996,14 +3034,61 @@ document.addEventListener('click',function(e){
 /* INIT                                     */
 /* ═══════════════════════════════════════ */
 
+/* ---- Sample dates move with today ----
+   The sample portfolio was written around Mon Nov 23, 2026. Every whole-string date in the sample
+   (trades, open positions, prices, snapshot, research, earnings) moves forward in whole weeks so the
+   sample never shows negative DTE or a weeks-old snapshot, and expiries stay on the same weekday.
+   Saved sample books remember the shift they were saved with (_sampleShift) and catch up on load. */
+var WT_SAMPLE_ANCHOR=[2026,10,23];
+var WT_MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+function wtSampleShiftDays(now){
+  now=now||new Date();
+  var a=new Date(WT_SAMPLE_ANCHOR[0],WT_SAMPLE_ANCHOR[1],WT_SAMPLE_ANCHOR[2]),t=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+  var d=Math.round((t-a)/86400000);
+  return d>0?Math.floor(d/7)*7:0;
+}
+function wtShiftDateStr(s,days){
+  if(typeof s!=='string'||!days)return s;
+  var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s);
+  if(m){var d=new Date(+m[1],+m[2]-1,+m[3]+days);return isoOf(d);}
+  m=/^([A-Z][a-z]{2}) (\d{1,2}), (\d{4})$/.exec(s);
+  if(m&&WT_MON.indexOf(m[1])>=0){var e=new Date(+m[3],WT_MON.indexOf(m[1]),+m[2]+days);return WT_MON[e.getMonth()]+' '+e.getDate()+', '+e.getFullYear();}
+  return s;
+}
+function wtShiftDates(o,days){
+  if(!o||typeof o!=='object'||!days)return o;
+  Object.keys(o).forEach(function(k){
+    var v=o[k];
+    if(typeof v==='string')o[k]=wtShiftDateStr(v,days);
+    else if(v&&typeof v==='object')wtShiftDates(v,days);
+  });
+  return o;
+}
+var WT_SAMPLE_SHIFT=wtSampleShiftDays();
+if(WT_SAMPLE_SHIFT){
+  [TRADES,POSITIONS,PRICES,SNAP,ANALYST_TARGETS,EARNINGS,IV_DATA,CANDIDATES].forEach(function(o){wtShiftDates(o,WT_SAMPLE_SHIFT);});
+  RESEARCH_ASOF=wtShiftDateStr(RESEARCH_ASOF,WT_SAMPLE_SHIFT);
+  EARN_VERIFIED=wtShiftDateStr(EARN_VERIFIED,WT_SAMPLE_SHIFT);
+}
+
+/* Not using the sample (started blank, or replaced it with a CSV): keep the sample prices, account
+   snapshot and cash adjustments from coming back on reload. */
+var WT_NO_SAMPLE=false;
+try{WT_NO_SAMPLE=!isFirstRun()&&!isSamplePortfolioActive();}catch(e){}
+if(WT_NO_SAMPLE){
+  captureSeed();
+  PRICES={};CASH_ADJ=[];
+  SNAP={date:todayISO(),iso:'',liq:0,equity:0,longMkt:0,margin:0,shortOpt:0,maint:0,bp:0,eqPct:0,loginExp:''};
+}
+
 // Merge saved prices
 try{
   var sp=JSON.parse(localStorage.getItem('wt_prices')||'null');
-  if(sp&&typeof sp==='object'){Object.keys(sp).forEach(function(k){if(PRICES[k]&&sp[k]&&sp[k].p>0&&Date.parse(sp[k].d)>Date.parse(PRICES[k].d))PRICES[k]=sp[k];});}
+  if(sp&&typeof sp==='object'){Object.keys(sp).forEach(function(k){if(sp[k]&&sp[k].p>0&&(!PRICES[k]||Date.parse(sp[k].d)>Date.parse(PRICES[k].d)))PRICES[k]=sp[k];});}
 }catch(e){}
 
 // Load saved snapshot (only if newer than built-in)
-try{var sn=JSON.parse(localStorage.getItem('wt_snap')||'null');if(sn&&sn.iso&&sn.iso>(SNAP.iso||''))SNAP=sn;}catch(e){}
+try{var sn=JSON.parse(localStorage.getItem('wt_snap')||'null');if(sn&&sn.iso&&(WT_NO_SAMPLE||sn.iso>(SNAP.iso||'')))SNAP=sn;}catch(e){}
 
 // Load saved prefs
 try{
@@ -3047,7 +3132,7 @@ function applyAnalystLive(){
         var tr=ANALYST_LIVE.tracked||[];
         lst.sort(function(x,y){var tx=tr.indexOf(x.firm)>=0?1:0,ty=tr.indexOf(y.firm)>=0?1:0;return ty-tx||(y.date<x.date?-1:1);});
         if(lst.length>=3)at.targets=lst.slice(0,8);
-        at.src='Auto-updated '+d.asof+' from Yahoo Finance by the PC script (consensus of '+(d.n||'?')+' analysts, range $'+Math.round(d.low||0)+' to $'+Math.round(d.high||0)+'). Firm targets are the latest firm actions in the past 120 days'+(lst.length<3?' (too few found, so the earlier manual list was kept)':'')+'.';
+        at.src='Updated '+d.asof+' from Yahoo Finance (consensus of '+(d.n||'?')+' analysts, range $'+Math.round(d.low||0)+' to $'+Math.round(d.high||0)+'). Firm targets are the latest firm actions in the past 120 days'+(lst.length<3?' (too few found, so the earlier manual list was kept)':'')+'.';
       }
     }
     var ed=d.earnings&&d.earnings[0];
@@ -3098,7 +3183,7 @@ function scorecardHtml(){
   var th='style="padding:6px 8px;text-align:right;color:var(--muted);font-weight:600;font-size:11px;"';
   var thl='style="padding:6px 8px;text-align:left;color:var(--muted);font-weight:600;font-size:11px;"';
   return '<div style="'+box+'">'+head+
-   '<div style="font-size:11px;color:var(--muted);margin-bottom:10px;">Updated '+fmtD(liveAsOf())+' by the PC script · '+ANALYST_LIVE.totalActionsStored+' analyst calls stored · grades get sharper as more calls build up</div>'+callout+
+   '<div style="font-size:11px;color:var(--muted);margin-bottom:10px;">Updated '+fmtD(liveAsOf())+' from an optional analyst file · '+ANALYST_LIVE.totalActionsStored+' analyst calls stored · grades get sharper as more calls build up</div>'+callout+
    '<div style="overflow-x:auto;"><table style="width:100%;border-collapse:collapse;font-size:12px;"><thead><tr><th '+thl+'>Firm</th><th '+th+'>Calls</th><th '+th+' title="How often the stock moved the way the call implied, 20 trading days later">Right way (20d)</th><th '+th+' title="Average stock move in the call direction after 20 trading days">Avg move after</th><th '+th+' title="How far off the price target was versus what the stock really did (judged after 6+ months)">Target miss</th><th '+th+' title="Positive = targets were higher than what happened (too optimistic)">Tilt</th><th '+th+'>Score</th><th '+thl+'>Verdict</th></tr></thead><tbody>'+tr+'</tbody></table></div>'+
    '<div style="font-size:11px;color:var(--muted);margin-top:8px;line-height:1.5;"><strong>Score (0–100)</strong> = 55% how often the stock moved the way the call implied + 45% how realistic the targets were. Small samples are pulled toward 50 so a lucky streak does not look like skill. <strong>Tilt</strong> above 0 means the firm tends to be too optimistic.</div>'+
    (stockRows?'<h3 style="margin:16px 0 6px;color:var(--white);font-size:14px;">Weighted target by stock</h3><div style="overflow-x:auto;"><table style="width:100%;border-collapse:collapse;font-size:12px;"><thead><tr><th '+thl+'>Stock</th><th '+th+'>Consensus</th><th '+th+'>Simple firm avg</th><th '+th+'>Score-weighted</th><th '+th+'>Firms</th><th '+th+'>Upside to weighted</th></tr></thead><tbody>'+stockRows+'</tbody></table></div><div style="font-size:11px;color:var(--muted);margin-top:6px;">Score-weighted gives more say to firms with better track records. It is a cross-check, not a prediction.</div>':'')+
@@ -3262,4 +3347,1402 @@ function renderTax(){
 }
 
 try{captureSeed();var first=isFirstRun();if(!first)loadData();updatePrivBtn();applyAnalystLive();syncSampleBanner();showTab('dashboard');if(first)showWelcome(true);else if(document.documentElement.classList)document.documentElement.classList.remove('wt-first-run');}catch(e){console.error('Init error:',e);}
+
+/* ---- Visuals Phase 1 and Job 2 fixes ---- */
+/* Phase 1 visuals + Job 2 fixes (motion, summit, goal wheel, glyphs, margin
+   meter, annualized ROC vs benchmark, roll log, strike-below-basis, after-tax
+   annualized). Injected at the end of the main script so these declarations
+   replace earlier same-named functions (mountainSvg) and wrap renderers.
+   Original artwork only — no game-show art or naming. */
+/* Pane insertion that keeps listeners.
+   Renderers attach click/change handlers to their own buttons right after they draw. An overlay that then does
+   pane.innerHTML = pane.innerHTML.replace(...) re-parses the whole pane and silently drops every one of those handlers
+   (Performance range buttons, Settings Save, Research Copy ...). Insert with insertAdjacentHTML instead: only the new
+   nodes are parsed and existing nodes (and their listeners) are untouched.
+   where: 'afterH2' (after the first <h2>, else at the top) or 'end' (append). Falls back to string splicing only when
+   the node has no insertAdjacentHTML (the headless smoke-test DOM stub). */
+function wtPaneInsert(pane,html,where){
+  if(!pane||!html)return false;
+  where=where||'afterH2';
+  if(typeof pane.insertAdjacentHTML==='function'){
+    if(where==='end'){pane.insertAdjacentHTML('beforeend',html);return true;}
+    var h=typeof pane.querySelector==='function'?pane.querySelector('h2'):null;
+    if(h&&typeof h.insertAdjacentHTML==='function'){h.insertAdjacentHTML('afterend',html);return true;}
+    pane.insertAdjacentHTML('afterbegin',html);return true;
+  }
+  var cur=String(pane.innerHTML||'');
+  if(where==='end'){pane.innerHTML=cur+html;return true;}
+  var m=/<\/h2>/i.exec(cur);
+  pane.innerHTML=m?cur.slice(0,m.index+m[0].length)+html+cur.slice(m.index+m[0].length):html+cur;
+  return true;
+}
+if(typeof window!=='undefined')window.wtPaneInsert=wtPaneInsert;
+
+function visualsCSS(){
+  return [
+    'html.motion-off *,html.motion-off *::before,html.motion-off *::after{animation:none !important;transition:none !important;}',
+    '@media (prefers-reduced-motion: reduce){',
+    '  html:not(.motion-on) *,html:not(.motion-on) *::before,html:not(.motion-on) *::after{animation:none !important;transition:none !important;}',
+    '}',
+    '.summit-wrap{width:100%;}',
+    '.summit-svg{width:100%;height:auto;display:block;}',
+    '.summit-hiker{transform-box:fill-box;transform-origin:center;}',
+    'html.motion-on .summit-hiker.summit-move,html:not(.motion-off):not(.motion-on) .summit-hiker.summit-move{transition:transform 0.9s cubic-bezier(0.22,1,0.36,1);}',
+    '.goal-wheel{display:flex;align-items:center;gap:14px;flex-wrap:wrap;}',
+    '.goal-wheel svg{display:block;flex:0 0 auto;}',
+    '.goal-wheel-legend{font-size:11px;color:var(--muted);line-height:1.6;}',
+    '.goal-wheel-legend b{color:var(--white);font-weight:600;}',
+    '.glyph-row{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 10px;}',
+    '.glyph{flex:1 1 90px;min-width:90px;background:#0d111788;border:1px solid var(--border);border-radius:8px;padding:8px 8px 6px;}',
+    '.glyph-label{font-size:9px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin-bottom:4px;}',
+    '.glyph-value{font-size:13px;font-weight:700;color:var(--white);}',
+    '.glyph-sub{font-size:9px;color:var(--muted);margin-top:2px;}',
+    '.glyph-meter{height:5px;border-radius:3px;background:var(--border);overflow:hidden;margin-top:6px;}',
+    '.glyph-meter>i{display:block;height:100%;border-radius:3px;}',
+    'html.motion-on .glyph-fuse.hot>i,html:not(.motion-off):not(.motion-on) .glyph-fuse.hot>i{animation:fuse-pulse 1.6s ease-in-out infinite;}',
+    '@keyframes fuse-pulse{0%,100%{opacity:1}50%{opacity:.45}}',
+    '.basis-warn{margin:8px 0 0;padding:8px 10px;border-radius:6px;background:rgba(210,153,34,.12);border:1px solid rgba(210,153,34,.35);color:var(--gold);font-size:11px;line-height:1.4;}',
+    '.margin-meter{margin:8px 0 12px;}',
+    '.margin-meter-track{position:relative;height:14px;border-radius:7px;background:linear-gradient(90deg,var(--green) 0 20%,var(--gold) 20% 35%,var(--red) 35% 100%);opacity:.85;}',
+    '.margin-meter-mark{position:absolute;top:-3px;width:3px;height:20px;background:var(--white);border-radius:2px;box-shadow:0 0 0 2px rgba(0,0,0,.35);}',
+    '.margin-meter-labels{display:flex;justify-content:space-between;font-size:10px;color:var(--muted);margin-top:6px;}',
+    '.margin-empty{font-size:13px;color:var(--muted);padding:8px 0;}',
+    '.roc-compare{display:grid;grid-template-columns:1fr 1fr;gap:10px;}',
+    '@media (max-width:640px){.roc-compare{grid-template-columns:1fr;}}'
+  ].join('\n');
+}
+
+function ensureVisualsStyle(){
+  if(typeof document==='undefined'||!document.getElementById)return;
+  if(document.getElementById('wt-visuals-css'))return;
+  var s=document.createElement('style');
+  s.id='wt-visuals-css';
+  s.textContent=visualsCSS();
+  var head=document.head||document.getElementsByTagName&&document.getElementsByTagName('head')[0]||document.documentElement;
+  if(head&&head.appendChild)head.appendChild(s);
+  else if(document.documentElement)document.documentElement.appendChild(s);
+}
+
+function loadPrefsObj(){
+  try{return JSON.parse(localStorage.getItem('wt_prefs')||'{}')||{};}catch(e){return {};}
+}
+function savePrefsObj(p){
+  try{localStorage.setItem('wt_prefs',JSON.stringify(p||{}));}catch(e){}
+}
+function motionPref(){
+  var p=loadPrefsObj();
+  return (p.motion==='on'||p.motion==='off'||p.motion==='system')?p.motion:'system';
+}
+function systemWantsReducedMotion(){
+  try{
+    if(typeof window!=='undefined'&&window.matchMedia)
+      return !!window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  }catch(e){}
+  return false;
+}
+function motionEnabled(){
+  var p=motionPref();
+  if(p==='off')return false;
+  if(p==='on')return true;
+  return !systemWantsReducedMotion();
+}
+function applyMotionClass(){
+  var off=!motionEnabled();
+  var el=(typeof document!=='undefined')?document.documentElement:null;
+  if(!el)return off;
+  if(el.classList&&typeof el.classList.toggle==='function'){
+    el.classList.toggle('motion-off',off);
+    el.classList.toggle('motion-on',!off);
+  }else{
+    var c=String(el.className||'').split(/\s+/).filter(function(x){return x&&x!=='motion-off'&&x!=='motion-on';});
+    c.push(off?'motion-off':'motion-on');
+    el.className=c.join(' ');
+  }
+  return !off;
+}
+
+/* ---- Summit climb (original geometric hiker; keys off last painted fraction) ---- */
+var _summitPainted={locked:null,proj:null};
+
+function clamp01(x){
+  x=Number(x); if(!isFinite(x))return 0;
+  return x<0?0:(x>1?1:x);
+}
+function ridgePoint(t){
+  t=clamp01(t);
+  var pts=[[28,118],[70,108],[118,92],[168,78],[220,62],[272,50],[318,36],[358,24]];
+  var n=pts.length-1, x=t*n, i=Math.min(n-1,Math.floor(x)), u=x-i;
+  return {x:pts[i][0]+(pts[i+1][0]-pts[i][0])*u, y:pts[i][1]+(pts[i+1][1]-pts[i][1])*u};
+}
+function hikerGroup(x,y,moving){
+  /* Compact original figure: pack, brim hat, staff. Not a licensed character. */
+  var cls='summit-hiker'+(moving?' summit-move':'');
+  return '<g class="'+cls+'" style="transform:translate('+x.toFixed(2)+'px,'+y.toFixed(2)+'px)" aria-hidden="true">'+
+    '<line x1="7" y1="-18" x2="11" y2="8" stroke="#c9d1d9" stroke-width="1.4" stroke-linecap="round"/>'+
+    '<circle cx="0" cy="-14" r="3.1" fill="#e8c07a"/>'+
+    '<path d="M-4.2-16.2h8.4c.4 0 .6.4.3.7l-1.2 1.5h-6.6l-1.2-1.5c-.3-.3-.1-.7.3-.7z" fill="#1f6feb"/>'+
+    '<path d="M-3.4-10.6h6.8l1.6 9.2h-10z" fill="#58a6ff"/>'+
+    '<rect x="-5.2" y="-8.2" width="4.2" height="5.2" rx="1" fill="#3fb950"/>'+
+    '<path d="M-2.8-1.4l-2.4 11.2" stroke="#e8c07a" stroke-width="1.6" stroke-linecap="round"/>'+
+    '<path d="M2.4-1.4l2.6 11.2" stroke="#e8c07a" stroke-width="1.6" stroke-linecap="round"/>'+
+    '</g>';
+}
+function mountainSvg(lockedFrac,projFrac){
+  lockedFrac=clamp01(lockedFrac); projFrac=clamp01(projFrac);
+  if(projFrac<lockedFrac)projFrac=lockedFrac;
+  var reduce=!motionEnabled();
+  var prevL=_summitPainted.locked, prevP=_summitPainted.proj;
+  var same=prevL!=null && Math.abs(prevL-lockedFrac)<0.001 && Math.abs(prevP-projFrac)<0.001;
+  var fromL=(same||reduce||prevL==null)?lockedFrac:prevL;
+  var fromP=(same||reduce||prevP==null)?projFrac:prevP;
+  var start=ridgePoint(fromL), end=ridgePoint(lockedFrac);
+  var pStart=ridgePoint(fromP), pEnd=ridgePoint(projFrac);
+  var moving=!same && !reduce && prevL!=null;
+  /* Remember the target immediately so a dashboard re-render of the same
+     state does not restart the walk-on. */
+  _summitPainted.locked=lockedFrac; _summitPainted.proj=projFrac;
+  var ridge='M28 118 L70 108 118 92 168 78 220 62 272 50 318 36 358 24';
+  var fill=ridge+' L358 132 L28 132 Z';
+  var loc=same||reduce||prevL==null?end:start;
+  var ploc=same||reduce||prevP==null?pEnd:pStart;
+  var aria='Summit climb. Locked '+(lockedFrac*100).toFixed(0)+' percent of the monthly goal, projected '+(projFrac*100).toFixed(0)+' percent.';
+  var svg='<div class="summit-wrap"><svg class="summit-svg" viewBox="0 0 400 150" role="img" aria-label="'+aria+'">'+
+    '<defs><linearGradient id="summit-face" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#161b22"/><stop offset="1" stop-color="#21262d"/></linearGradient></defs>'+
+    '<path d="'+fill+'" fill="url(#summit-face)" stroke="none"/>'+
+    '<path d="'+ridge+'" fill="none" stroke="#30363d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>'+
+    '<circle cx="'+pEnd.x.toFixed(1)+'" cy="'+pEnd.y.toFixed(1)+'" r="4" fill="var(--gold)" opacity=".85"/>'+
+    hikerGroup(loc.x, loc.y-2, moving)+
+    '</svg></div>';
+  /* If we painted the start of a move, snap to the end on the next frame via
+     a data hook tests can inspect; CSS transition carries the walk. */
+  if(moving){
+    svg=svg.replace('translate('+start.x.toFixed(2)+'px,'+(start.y-2).toFixed(2)+'px)',
+                    'translate('+end.x.toFixed(2)+'px,'+(end.y-2).toFixed(2)+'px)');
+  }
+  return svg;
+}
+function resetSummitPaint(){ _summitPainted.locked=null; _summitPainted.proj=null; }
+function summitPaintedState(){ return {locked:_summitPainted.locked, proj:_summitPainted.proj}; }
+
+/* ---- Goal wheel (replaces the duplicate Monthly Goal Progress bar) ---- */
+function goalWheelHTML(locked,pending,goal){
+  locked=Number(locked)||0; pending=Number(pending)||0; goal=Number(goal)||0;
+  var r=36, c=2*Math.PI*r, toGo=Math.max(0,goal-locked-pending);
+  var lFrac=goal>0?Math.min(1,locked/goal):0;
+  var pFrac=goal>0?Math.min(1-lFrac,pending/goal):0;
+  var pct=goal>0?((locked+pending)/goal*100):0;
+  var lLen=c*lFrac, pLen=c*pFrac, rest=Math.max(0,c-lLen-pLen);
+  var dash=[lLen,pLen,rest].map(function(n){return Math.max(0,n).toFixed(2);}).join(' ');
+  var center=goal>0?pct.toFixed(0)+'%':'—';
+  return '<div class="kpi-card kpi-goal-wheel" data-goal-wheel="1">'+
+    '<div class="kpi-label" style="margin-bottom:8px">Monthly goal</div>'+
+    '<div class="goal-wheel">'+
+      '<svg viewBox="0 0 96 96" width="88" height="88" role="img" aria-label="Monthly goal wheel, '+(pct).toFixed(0)+' percent including pending premium.">'+
+        '<circle cx="48" cy="48" r="'+r+'" fill="none" stroke="var(--border)" stroke-width="8"/>'+
+        '<g transform="rotate(-90 48 48)">'+
+          '<circle cx="48" cy="48" r="'+r+'" fill="none" stroke-width="8" stroke-linecap="butt" '+
+            'stroke="var(--green)" stroke-dasharray="'+dash+'" stroke-dashoffset="0"/>'+
+          '<circle cx="48" cy="48" r="'+r+'" fill="none" stroke-width="8" stroke-linecap="butt" '+
+            'stroke="var(--gold)" stroke-dasharray="0 '+lLen.toFixed(2)+' '+pLen.toFixed(2)+' '+rest.toFixed(2)+'"/>'+
+        '</g>'+
+        '<text x="48" y="52" text-anchor="middle" fill="var(--white)" font-size="16" font-weight="700" font-family="system-ui,sans-serif">'+center+'</text>'+
+      '</svg>'+
+      '<div class="goal-wheel-legend">'+
+        '<div><b style="color:var(--green)">●</b> Locked '+(typeof fc==='function'?fc(locked):('$'+locked.toFixed(0)))+'</div>'+
+        '<div><b style="color:var(--gold)">●</b> Pending '+(typeof fc==='function'?fc(pending):('$'+pending.toFixed(0)))+'</div>'+
+        '<div>To go '+(typeof fc==='function'?fc(toGo):('$'+toGo.toFixed(0)))+' of '+(typeof m0==='function'?m0(goal):('$'+goal.toFixed(0)))+'</div>'+
+      '</div>'+
+    '</div></div>';
+}
+function replaceMonthlyGoalProgress(html){
+  if(!html)return html;
+  var locked=0,pending=0,goal=(typeof ACCOUNT!=='undefined'&&ACCOUNT.goal)||0;
+  try{
+    if(typeof closedMonthNet==='function')locked=closedMonthNet(typeof curMonth==='function'?curMonth():undefined);
+    if(typeof pendingPositionCredit==='function')pending=pendingPositionCredit();
+  }catch(e){}
+  var wheel=goalWheelHTML(locked,pending,goal);
+  var re=/<div class="kpi-card"><div class="kpi-label"[^>]*>Monthly Goal Progress<\/div>[\s\S]*?<\/div><\/div>/;
+  if(re.test(html))return html.replace(re,wheel);
+  return html;
+}
+
+/* Same swap on the live DOM: only the Monthly Goal Progress card is replaced, so listeners elsewhere on the Dashboard survive
+   (assigning pane.innerHTML would re-parse and strip them). Returns true when a card was swapped. */
+function swapMonthlyGoalCardInDom(pane){
+  if(!pane||typeof pane.querySelectorAll!=='function')return false;
+  var cards=pane.querySelectorAll('.kpi-card');
+  if(!cards||typeof cards.length!=='number')return false;
+  for(var i=0;i<cards.length;i++){
+    var c=cards[i],lab=c&&c.firstElementChild;
+    if(lab&&/Monthly Goal Progress/.test(lab.textContent||'')&&typeof c.insertAdjacentHTML==='function'){
+      var wrapped=replaceMonthlyGoalProgress(c.outerHTML);
+      if(wrapped===c.outerHTML)return false;
+      c.insertAdjacentHTML('beforebegin',wrapped);
+      c.parentNode.removeChild(c);
+      return true;
+    }
+  }
+  return false;
+}
+
+/* ---- Contract glyphs ---- */
+function preferredOTM(){
+  var p=loadPrefsObj();
+  var n=parseFloat(p.otm);
+  return isFinite(n)&&n>0?n:5;
+}
+function positionSpot(po){
+  var tk=po&&po.ticker;
+  if(!tk||typeof PRICES==='undefined'||!PRICES[tk])return null;
+  var q=PRICES[tk];
+  var px=q.p||q.last||q.close;
+  return (px!=null&&isFinite(px))?Number(px):null;
+}
+function equityBasis(tk){
+  if(typeof EQUITIES==='undefined')return null;
+  for(var i=0;i<EQUITIES.length;i++){
+    if(EQUITIES[i].ticker===tk){
+      var c=EQUITIES[i].cost||EQUITIES[i].basis||EQUITIES[i].avgCost;
+      return (c!=null&&isFinite(c))?Number(c):null;
+    }
+  }
+  return null;
+}
+function isShortCall(po){
+  var t=String(po&&po.type||'').toLowerCase();
+  return t.indexOf('call')>=0 && t.indexOf('long')<0;
+}
+function isShortPut(po){
+  var t=String(po&&po.type||'').toLowerCase();
+  return t.indexOf('put')>=0 || t==='csp';
+}
+function capturePct(po){
+  var cr=Number(po&&po.credit)||0;
+  if(cr<=0)return {pct:null,label:'No credit',note:''};
+  var mv=po.mv;
+  if(mv==null||mv===''||!isFinite(Number(mv)))return {pct:null,label:'Mark needed',note:'Add a mark to see capture'};
+  var mark=Math.abs(Number(mv));
+  var pct=(cr-mark)/cr*100;
+  return {pct:pct,label:pct.toFixed(0)+'%',note:pct>=80?'At or past 80%':'Toward 80% BTC'};
+}
+function tightnessPct(po){
+  var spot=positionSpot(po), strike=Number(po&&po.strike)||0;
+  if(spot==null||!(strike>0))return {pct:null,otm:null,label:'No spot',note:'Price needed',warn:false};
+  var otm, kind;
+  if(isShortCall(po)){ otm=(strike-spot)/spot*100; kind='call'; }
+  else if(isShortPut(po)){ otm=(spot-strike)/spot*100; kind='put'; }
+  else { otm=(strike-spot)/spot*100; kind=''; }
+  var pref=preferredOTM();
+  var warn=false;
+  var note;
+  if(otm>=pref){ note=otm.toFixed(1)+'% OTM (target '+pref+'%)'; }
+  else if(otm>=0){ note=otm.toFixed(1)+'% OTM, inside '+pref+'% target'; }
+  else { note=Math.abs(otm).toFixed(1)+'% ITM — assignment risk'; }
+  /* Assignment tightness is risk context, never a P&L loss label. */
+  return {pct:otm,otm:otm,label:(otm>=0?otm.toFixed(1)+'% OTM':Math.abs(otm).toFixed(1)+'% ITM'),note:note,kind:kind,warn:warn};
+}
+function strikeBelowBasis(po){
+  if(!isShortCall(po))return {warn:false};
+  var basis=equityBasis(po.ticker);
+  var strike=Number(po.strike)||0;
+  if(basis==null||!(strike>0))return {warn:false,basis:basis,strike:strike};
+  return {warn:strike<basis,basis:basis,strike:strike};
+}
+function dteFuse(po){
+  var dte=typeof calcDTE==='function'?calcDTE(po&&po.expiry):null;
+  if(dte==null)return {dte:null,label:'—',hot:false,frac:0};
+  var frac=Math.max(0,Math.min(1,dte/30));
+  return {dte:dte,label:dte+'d',hot:dte<=7&&dte>=0,frac:frac,note:dte<=7?'Last week — fuse is short':'Of a 30-day fuse'};
+}
+function contractGlyphs(po){
+  var cap=capturePct(po), tight=tightnessPct(po), fuse=dteFuse(po), basis=strikeBelowBasis(po);
+  function meter(frac,color){
+    var w=Math.max(0,Math.min(100,(frac!=null?frac:0)*100));
+    return '<div class="glyph-meter"><i style="width:'+w.toFixed(0)+'%;background:'+color+'"></i></div>';
+  }
+  var capColor=(cap.pct==null)?'var(--muted)':(cap.pct>=80?'var(--green)':(cap.pct>=0?'var(--gold)':'var(--red)'));
+  var capFrac=cap.pct==null?0:Math.max(0,Math.min(1,cap.pct/100));
+  var tightColor=(tight.otm==null)?'var(--muted)':(tight.otm>=preferredOTM()?'var(--green)':(tight.otm>=0?'var(--gold)':'var(--red)'));
+  var tightFrac=(tight.otm==null)?0:Math.max(0,Math.min(1,(tight.otm+10)/20));
+  var fuseColor=fuse.hot?'var(--red)':(fuse.dte!=null&&fuse.dte<=14?'var(--gold)':'var(--green)');
+  var html='<div class="glyph-row" data-contract-glyphs="1">'+
+    '<div class="glyph"><div class="glyph-label">Capture</div><div class="glyph-value" style="color:'+capColor+'">'+cap.label+'</div><div class="glyph-sub">'+cap.note+'</div>'+meter(capFrac,capColor)+'</div>'+
+    '<div class="glyph"><div class="glyph-label">Tightness</div><div class="glyph-value" style="color:'+tightColor+'">'+tight.label+'</div><div class="glyph-sub">'+tight.note+'</div>'+meter(tightFrac,tightColor)+'</div>'+
+    '<div class="glyph'+(fuse.hot?' glyph-fuse hot':'')+'"><div class="glyph-label">DTE fuse</div><div class="glyph-value" style="color:'+fuseColor+'">'+fuse.label+'</div><div class="glyph-sub">'+(fuse.note||'')+'</div>'+meter(fuse.frac,fuseColor)+'</div>'+
+    '</div>';
+  if(basis.warn){
+    html+='<div class="basis-warn" data-basis-warn="1">Strike $'+basis.strike+' is below share basis $'+basis.basis.toFixed(2)+'. A call assignment would sell the shares below your cost. This is a planning flag only — assignment is not treated as a failed trade.</div>';
+  }
+  return html;
+}
+
+function renderExpirationCalendar(){
+  var sorted=(typeof POSITIONS==='undefined'?[]:POSITIONS.slice()).sort(function(a,b){
+    var da=typeof calcDTE==='function'?calcDTE(a.expiry):null;
+    var db=typeof calcDTE==='function'?calcDTE(b.expiry):null;
+    if(da===null)return 1;if(db===null)return-1;return da-db;
+  });
+  if(sorted.length===0)return'<div style="color:var(--muted);font-size:13px;padding:12px 0;">No open option positions.</div>';
+  return sorted.map(function(po){
+    var dte=typeof calcDTE==='function'?calcDTE(po.expiry):null;
+    var color=typeof dteColor==='function'?dteColor(dte):'var(--muted)';
+    var btc=po.credit>0&&typeof btcTargetContract==='function'?btcTargetContract(po.credit,po.contracts||po.qty):0;
+    var perSh=(btc/100).toFixed(2);
+    var barPct=(dte!==null&&dte>=0)?Math.max(3,Math.min(100,(dte/30)*100)):3;
+    var urgencyTag='';
+    if(dte!==null&&dte<=3)urgencyTag=' <span style="color:var(--red);font-size:10px;font-weight:700;">⚠️ EXPIRING VERY SOON</span>';
+    else if(dte!==null&&dte<=7)urgencyTag=' <span style="color:var(--red);font-size:10px;font-weight:600;">⚠️ GAMMA RISK</span>';
+    else if(dte!==null&&dte<=14)urgencyTag=' <span style="color:var(--gold);font-size:10px;">⏱ MONITOR</span>';
+    var money=function(n){return typeof m0==='function'?m0(n):('$'+Math.round(n));};
+    var priv=typeof PRIV!=='undefined'&&PRIV;
+    return'<div style="background:var(--panel);border:1px solid '+color+'40;border-left:4px solid '+color+';border-radius:8px;padding:14px 16px;margin-bottom:10px;">'+
+      '<div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:10px;">'+
+        '<div style="display:flex;align-items:center;gap:8px;">'+
+          '<span style="background:'+color+'18;color:'+color+';border-radius:5px;padding:3px 10px;font-weight:700;font-size:15px;">'+po.ticker+'</span>'+
+          (typeof typeBadge==='function'?typeBadge(po.type):po.type)+
+          '<span style="color:var(--muted);font-size:12px;">$'+po.strike+' strike</span>'+
+        '</div>'+
+        '<div style="display:flex;align-items:center;gap:6px;">'+(typeof dteBadge==='function'?dteBadge(dte):'')+urgencyTag+'</div>'+
+      '</div>'+
+      contractGlyphs(po)+
+      '<div style="margin-bottom:12px;">'+
+        '<div style="display:flex;justify-content:space-between;font-size:10px;color:var(--muted);margin-bottom:4px;">'+
+          '<span>Today</span><span>Expires <strong style="color:var(--white);">'+po.expiry+'</strong></span>'+
+        '</div>'+
+        '<div style="background:var(--border);border-radius:4px;height:8px;overflow:hidden;">'+
+          '<div style="height:100%;border-radius:4px;background:'+color+';width:'+barPct.toFixed(1)+'%;'+(motionEnabled()?'transition:width 0.4s;':'')+'"></div>'+
+        '</div>'+
+      '</div>'+
+      (po.credit>0?
+        '<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;">'+
+          '<div style="background:#0d111788;border-radius:6px;padding:8px 10px;">'+
+            '<div style="font-size:9px;color:var(--muted);text-transform:uppercase;margin-bottom:2px;">Credit Received</div>'+
+            '<div style="font-size:16px;font-weight:700;color:var(--green);">+'+money(po.credit)+'</div>'+
+          '</div>'+
+          '<div style="background:#0d111788;border-radius:6px;padding:8px 10px;">'+
+            '<div style="font-size:9px;color:var(--muted);text-transform:uppercase;margin-bottom:2px;">80% BTC Target</div>'+
+            '<div style="font-size:16px;font-weight:700;color:var(--gold);">'+(priv?'••••':'$'+perSh+'/sh')+'</div>'+
+          '</div>'+
+          '<div style="background:#0d111788;border-radius:6px;padding:8px 10px;">'+
+            '<div style="font-size:9px;color:var(--muted);text-transform:uppercase;margin-bottom:2px;">If Expires Worthless</div>'+
+            '<div style="font-size:16px;font-weight:700;color:var(--white);">+'+money(po.credit)+'</div>'+
+          '</div>'+
+        '</div>'
+      :'')+
+    '</div>';
+  }).join('');
+}
+
+/* ---- Margin meter (20% green / 35% yellow). Empty when no loan/equity. ---- */
+function marginLoanPct(){
+  var snap=typeof SNAP!=='undefined'?SNAP:null;
+  if(!snap)return null;
+  var eq=Number(snap.equity)||0;
+  var loan=Number(snap.margin);
+  if(loan==null||isNaN(loan))loan=Number(snap.loan);
+  if(!(eq>0) && !(loan>0))return null;
+  if(!(eq>0))return null;
+  return {pct:(loan||0)/eq*100, loan:loan||0, equity:eq};
+}
+function marginMeterHTML(info){
+  if(!info){
+    return '<div class="margin-empty" data-margin-meter="empty">Margin meter is waiting on a loan and equity snapshot. Enter the loan and account value in Settings, or leave this empty.</div>';
+  }
+  var pct=info.pct, x=Math.max(0,Math.min(100,pct));
+  var tone=pct<20?'var(--green)':(pct<35?'var(--gold)':'var(--red)');
+  return '<div class="margin-meter" data-margin-meter="live">'+
+    '<div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:6px;"><span style="color:var(--muted)">Loan / equity</span><span style="color:'+tone+';font-weight:700">'+pct.toFixed(1)+'%</span></div>'+
+    '<div class="margin-meter-track"><div class="margin-meter-mark" style="left:calc('+x.toFixed(2)+'% - 1px)"></div></div>'+
+    '<div class="margin-meter-labels"><span>0%</span><span>20% comfortable</span><span>35% watch</span><span>100%</span></div>'+
+    '</div>';
+}
+
+/* ---- Assignment is never scored as a loss ---- */
+function isAssignmentOutcome(outcome){
+  var o=String(outcome||'').toLowerCase();
+  return o==='assigned'||o==='assignment'||o==='called away'||o==='called'||o==='exercised';
+}
+function isLossOutcome(outcome){
+  if(isAssignmentOutcome(outcome))return false;
+  var o=String(outcome||'').toLowerCase();
+  return o==='loss'||o==='loser'||o==='lost';
+}
+function outcomeShowsAsLoss(outcome){
+  return isLossOutcome(outcome);
+}
+
+/* ---- Annualized return on capital + benchmark ---- */
+function loadBench(){
+  try{return JSON.parse(localStorage.getItem('wt_bench')||'{}')||{};}catch(e){return {};}
+}
+function saveBench(b){
+  try{localStorage.setItem('wt_bench',JSON.stringify(b||{}));}catch(e){}
+}
+function spyQuoteFromPrices(){
+  if(typeof PRICES==='undefined')return null;
+  var sym=PRICES.SPY?'SPY':(PRICES.SPX?'SPX':null);
+  if(!sym)return null;
+  var q=PRICES[sym];
+  var last=q&&(q.p||q.last||q.close);
+  if(last==null||!isFinite(Number(last)))return null;
+  var asOf=q.d||'';
+  var source='Broker price quote ('+sym+')';
+  try{
+    if(typeof SCHWAB_EXPORT!=='undefined'&&SCHWAB_EXPORT&&SCHWAB_EXPORT.prices&&(SCHWAB_EXPORT.prices[sym]||SCHWAB_EXPORT.prices.SPY)){
+      source='Price history file ('+sym+')';
+      asOf=SCHWAB_EXPORT.generated||asOf;
+    }
+  }catch(e){}
+  return {symbol:sym,last:Number(last),prev:q.prev||q.prevClose||null,source:source,asOf:asOf};
+}
+function rocWindow(startISO,endISO){
+  var end=endISO|| (typeof todayISO==='function'?todayISO():null);
+  var start=startISO;
+  if(!start){
+    var trades=(typeof TRADES!=='undefined'?TRADES:[]);
+    var min=null;
+    for(var i=0;i<trades.length;i++){
+      var d=trades[i].d; if(!d)continue;
+      if(end&&d>end)continue;
+      if(!min||d<min)min=d;
+    }
+    start=min|| (end?end.slice(0,4)+'-01-01':null);
+  }
+  if(!start||!end)return {start:start,end:end,days:0};
+  var days=typeof daysBetween==='function'?daysBetween(start,end):0;
+  if(!(days>0)){
+    try{days=Math.max(0,Math.round((new Date(end+'T00:00:00')-new Date(start+'T00:00:00'))/86400000));}catch(e){days=0;}
+  }
+  return {start:start,end:end,days:days};
+}
+function windowPremium(start,end){
+  var all=(typeof TRADES!=='undefined'?TRADES:[]); var trades=all.filter(function(t){return typeof isPrem==='function'?isPrem(t):(t.type!=='Sale'&&t.type!=='LongCall');});
+  var sum=0;
+  for(var i=0;i<trades.length;i++){
+    var t=trades[i], d=t.cd||t.d;
+    if(start&&d<start)continue;
+    if(end&&d>end)continue;
+    sum+=(typeof net==='function'?net(t):((t.cr||0)-(t.db||0)));
+  }
+  return sum;
+}
+function deployedCapital(){
+  var cap=0, i;
+  if(typeof EQUITIES!=='undefined'){
+    for(i=0;i<EQUITIES.length;i++){
+      var e=EQUITIES[i], cost=Number(e.cost||e.basis||e.avgCost)||0;
+      cap+=(Number(e.shares)||0)*cost;
+    }
+  }
+  /* Same rows "Cash reserved for CSPs" uses: Positions when there are any, otherwise open CSP trades from the log. */
+  var rows=(typeof openOptionRows==='function')?openOptionRows():(typeof POSITIONS!=='undefined'?POSITIONS:[]);
+  if(rows){
+    for(i=0;i<rows.length;i++){
+      var p=rows[i];
+      /* Short options are stored with a negative contract count (-1 = one short put).
+         Collateral is strike x 100 x contracts, so use the size, not the sign. */
+      if(isShortPut(p)) cap+=(Number(p.strike)||0)*100*Math.abs(Number(p.contracts||p.qty)||1);
+    }
+  }
+  return cap;
+}
+function annualize(ret,days){
+  if(!(days>0)||ret==null||!isFinite(ret))return null;
+  return ret*(365/days);
+}
+function annualizedROC(opts){
+  opts=opts||{};
+  var w=rocWindow(opts.start,opts.end);
+  var income=windowPremium(w.start,w.end);
+  var capital=deployedCapital();
+  var roc=(capital>0)?(income/capital):null;
+  return {
+    start:w.start,end:w.end,days:w.days,
+    income:income,capital:capital,roc:roc,
+    annualized:roc==null?null:annualize(roc,w.days),
+    method:'Net option premium in the window ÷ deployed capital (share cost + collateral for open cash-secured puts), then × 365 / days. Share sale gains are not in this headline.'
+  };
+}
+function benchmarkReturn(opts){
+  opts=opts||{};
+  var w=rocWindow(opts.start,opts.end);
+  var b=Object.assign({},loadBench(),opts.bench||{});
+  var spy=spyQuoteFromPrices();
+  var endPx=b.endPx!=null&&b.endPx!==''?Number(b.endPx):(spy?spy.last:null);
+  var startPx=b.startPx!=null&&b.startPx!==''?Number(b.startPx):null;
+  var ret=null, source='none', asOf=b.asOf||(spy&&spy.asOf)||w.end, note;
+  if(b.returnPct!=null&&b.returnPct!==''&&isFinite(Number(b.returnPct))){
+    ret=Number(b.returnPct)/100;
+    source=b.source||'User-entered benchmark return';
+    note='Uses the return you entered for this window. Provenance: '+(b.source||'not labeled')+'. As-of: '+(asOf||'not dated')+'.';
+  }else if(startPx>0&&endPx>0){
+    ret=(endPx-startPx)/startPx;
+    source=b.source|| (spy?spy.source:'User-entered start and end prices');
+    note=(spy&&(b.endPx==null||b.endPx===''))?('End price is the latest '+spy.symbol+' close from '+spy.source+(spy.asOf?(' as of '+spy.asOf):'')+'.'):('End price is user-entered. Source: '+(b.source||'unlabeled')+'.');
+    note+=' Start price is your figure from '+(b.startDate||w.start||'an unlabeled date')+'.';
+  }else if(spy){
+    source=spy.source;
+    asOf=spy.asOf||asOf;
+    note='A '+spy.symbol+' close is available ('+spy.last+(spy.asOf?(', as of '+spy.asOf):'')+') from '+spy.source+'. Enter the start close for the same window to compare. A single last price is not a period return, so no figure is invented here.';
+  }else{
+    note='No S&P 500 figure is on file. Enter a start and end close (or a period return), a source, and an as-of date — nothing is filled in for you.';
+  }
+  return {
+    symbol:(b.symbol||(spy&&spy.symbol)||'SPY'),
+    start:w.start,end:w.end,days:w.days,
+    startPx:startPx,endPx:endPx,ret:ret,
+    annualized:ret==null?null:annualize(ret,w.days),
+    source:source,asOf:asOf,note:note,spy:spy
+  };
+}
+
+function forecastedTaxSetAside(){
+  /* Planning set-aside from the Taxes page — a forecast, not a filed bill.
+     Mirrors renderTax: max(working, 0) * planningRate(prefs). */
+  try{
+    if(typeof taxModel==='function'&&typeof planningRate==='function'){
+      var P=typeof taxPrefs==='function'?taxPrefs():{};
+      var year=typeof TAX_YEAR!=='undefined'?TAX_YEAR:undefined;
+      var M=taxModel(year);
+      var rate=planningRate(P);
+      var working=M&&(M.working!=null?M.working:(M.workingGain!=null?M.workingGain:0));
+      var amt=Math.max(Number(working)||0,0)*Number(rate);
+      return {amount:amt,rate:rate,working:Number(working)||0,label:'planning rate × max(working gain, 0)'};
+    }
+  }catch(e){}
+  try{
+    var p=typeof taxPrefs==='function'?taxPrefs():(JSON.parse(localStorage.getItem('wt_tax')||'{}'));
+    if(p&&p.setAside!=null&&isFinite(Number(p.setAside)))return {amount:Number(p.setAside),label:'taxPrefs.setAside'};
+  }catch(e){}
+  return {amount:0,label:'no planning set-aside on file'};
+}
+function afterTaxAnnualizedROC(opts){
+  var raw=annualizedROC(opts);
+  var tax=forecastedTaxSetAside();
+  var income=raw.income-tax.amount;
+  var roc=(raw.capital>0)?(income/raw.capital):null;
+  return Object.assign({},raw,{
+    setAside:tax.amount,setAsideSource:tax.label,
+    afterTaxIncome:income,afterTaxRoc:roc,
+    afterTaxAnnualized:roc==null?null:annualize(roc,raw.days),
+    note:'After-tax figure subtracts the forecasted year-end tax set-aside ('+tax.label+'), not a filed 1099-B bill.'
+  });
+}
+
+function pctStr(x){
+  if(x==null||!isFinite(x))return '—';
+  return (x*100).toFixed(1)+'%';
+}
+function renderROCCompareCard(){
+  var roc=annualizedROC();
+  var bench=benchmarkReturn({start:roc.start,end:roc.end});
+  var money=function(n){return typeof fc==='function'?fc(n):('$'+Number(n).toFixed(0));};
+  var benchFig=bench.ret==null?'—':pctStr(bench.ret)+' <span style="color:var(--muted);font-weight:500">('+pctStr(bench.annualized)+' ann.)</span>';
+  return '<div class="card" data-roc-card="1" style="margin-bottom:16px;">'+
+    '<h3>Annualized return vs S&P 500</h3>'+
+    '<p style="font-size:12px;color:var(--muted);margin:0 0 12px;">Same window: '+(roc.start||'—')+' to '+(roc.end||'—')+' ('+roc.days+' days). '+roc.method+'</p>'+
+    '<div class="roc-compare">'+
+      '<div style="background:#0d111788;border-radius:8px;padding:12px;"><div style="font-size:10px;color:var(--muted);text-transform:uppercase;">Your annualized ROC</div>'+
+        '<div style="font-size:22px;font-weight:700;color:var(--white)">'+pctStr(roc.annualized)+'</div>'+
+        '<div style="font-size:11px;color:var(--muted);margin-top:4px;">Period '+pctStr(roc.roc)+' · premium '+money(roc.income)+' on '+money(roc.capital)+' capital</div></div>'+
+      '<div style="background:#0d111788;border-radius:8px;padding:12px;"><div style="font-size:10px;color:var(--muted);text-transform:uppercase;">'+(bench.symbol||'SPY')+' same window</div>'+
+        '<div style="font-size:22px;font-weight:700;color:var(--white)">'+benchFig+'</div>'+
+        '<div style="font-size:11px;color:var(--muted);margin-top:4px;">'+bench.note+'</div></div>'+
+    '</div>'+
+    '<div class="form-row" style="margin-top:12px;">'+
+      '<div class="form-group"><label>Benchmark start close</label><input type="number" step="0.01" id="bench-start" value="'+(bench.startPx!=null?bench.startPx:'')+'"></div>'+
+      '<div class="form-group"><label>Start date</label><input type="text" id="bench-start-date" placeholder="YYYY-MM-DD" value="'+(loadBench().startDate||roc.start||'')+'"></div>'+
+      '<div class="form-group"><label>End close (blank = live quote if any)</label><input type="number" step="0.01" id="bench-end" value="'+(loadBench().endPx!=null?loadBench().endPx:'')+'"></div>'+
+      '<div class="form-group"><label>Or period return %</label><input type="number" step="0.01" id="bench-ret" value="'+(loadBench().returnPct!=null?loadBench().returnPct:'')+'"></div>'+
+      '<div class="form-group"><label>Source (required if you enter a figure)</label><input type="text" id="bench-source" placeholder="e.g. Yahoo Finance close" value="'+(loadBench().source||'')+'"></div>'+
+      '<div class="form-group"><label>As-of date</label><input type="text" id="bench-asof" placeholder="YYYY-MM-DD" value="'+(loadBench().asOf||'')+'"></div>'+
+    '</div>'+
+    '<button class="btn btn-outline" id="bench-save">Save benchmark</button>'+
+    '</div>';
+}
+
+/* ---- First-class roll logging ---- */
+/* Roll = close the original open short and open the new one. The form matches an existing Open trade
+   (ticker, type, strike, and expiry when given) and closes it, so its credit is not counted twice and its
+   cash is no longer reserved. With no match it records the closed leg from the form, as before. */
+function rollExpKey(s){
+  s=String(s||'').trim();
+  if(!s||s==='—')return '';
+  var d=new Date(/\d{4}/.test(s)?s:s+' 2000');
+  if(isNaN(d.getTime()))return s.toLowerCase().replace(/\s+/g,' ');
+  return (d.getMonth()+1)+'-'+d.getDate();
+}
+function rollFindOpen(ticker,type,strike,exp){
+  var k=rollExpKey(exp),s=Number(strike),hit=null;
+  if(typeof TRADES==='undefined')return null;
+  for(var i=0;i<TRADES.length;i++){
+    var t=TRADES[i];
+    if(!t||t.outcome!=='Open')continue;
+    if(String(t.ticker||'').toUpperCase()!==ticker)continue;
+    if(type&&t.type!==type)continue;
+    if(s&&Math.abs((Number(t.strike)||0)-s)>0.001)continue;
+    if(k&&rollExpKey(t.exp)!==k)continue;
+    hit=t;
+  }
+  return hit;
+}
+function rollNewId(){
+  var taken={};
+  TRADES.forEach(function(t){if(t&&t.id!=null)taken[t.id]=1;});
+  if(typeof nextId==='function'){try{var id=nextId();if(id&&!taken[id])return id;}catch(e){}}
+  var n=TRADES.length+1;
+  while(taken['r'+n])n++;
+  return 'r'+n;
+}
+function logRoll(spec){
+  spec=spec||{};
+  var ticker=String(spec.ticker||'').trim().toUpperCase();
+  if(!ticker)return {ok:false,error:'Ticker required'};
+  if(typeof TRADES==='undefined')return {ok:false,error:'No trade book'};
+  var rollId=spec.rollId||('r'+Date.now());
+  var date=spec.date||(typeof todayISO==='function'?todayISO():'');
+  var closeSpec=spec.close||{};
+  var openSpec=spec.open||{};
+  var blank=function(v){return v==null||String(v).trim()==='';};
+  var debitIn=!blank(closeSpec.debit)?closeSpec.debit:closeSpec.db;
+  var creditIn=!blank(openSpec.credit)?openSpec.credit:openSpec.cr;
+  if(!closeSpec.id&&!(Number(closeSpec.strike)>0))return {ok:false,error:'Close strike required'};
+  if(blank(debitIn)||!isFinite(Number(debitIn)))return {ok:false,error:'Buyback debit required (enter 0 if none)'};
+  if(!(Number(openSpec.strike)>0))return {ok:false,error:'New strike required'};
+  if(blank(openSpec.exp))return {ok:false,error:'New expiry required'};
+  if(blank(creditIn)||!isFinite(Number(creditIn)))return {ok:false,error:'New credit required (enter 0 if none)'};
+  var closeT=null,matched=false;
+  if(closeSpec.id){
+    for(var i=0;i<TRADES.length;i++){ if(TRADES[i].id===closeSpec.id){closeT=TRADES[i];break;} }
+    if(!closeT)return {ok:false,error:'Close trade not found'};
+    matched=true;
+  }else{
+    closeT=rollFindOpen(ticker,closeSpec.type||'',closeSpec.strike,closeSpec.exp);
+    if(closeT){matched=true;}
+    else{
+      if(blank(closeSpec.exp))return {ok:false,error:'Close expiry required (no open trade matched)'};
+      closeT={
+        id:rollNewId(),
+        d:closeSpec.d||date,
+        ticker:ticker,
+        type:closeSpec.type||'CC',
+        strike:Number(closeSpec.strike)||0,
+        exp:closeSpec.exp,
+        qty:Math.abs(parseInt(closeSpec.qty,10))||Math.abs(parseInt(openSpec.qty,10))||1,
+        cr:Number(closeSpec.credit||closeSpec.cr)||0,
+        db:0,
+        outcome:'Rolled',
+        cd:date
+      };
+      TRADES.push(closeT);
+    }
+  }
+  closeT.db=Number(debitIn)||0;
+  closeT.outcome='Rolled';
+  closeT.rollId=rollId;
+  closeT.cd=date||closeT.cd;
+  var openT={
+    id:rollNewId(),
+    d:openSpec.d||date,
+    ticker:ticker,
+    type:openSpec.type||closeT.type||'CC',
+    strike:Number(openSpec.strike)||0,
+    exp:openSpec.exp,
+    qty:Math.abs(parseInt(openSpec.qty,10))||Math.abs(parseInt(closeT.qty,10))||1,
+    cr:Number(creditIn)||0,
+    db:Number(openSpec.debit||openSpec.db)||0,
+    outcome:'Open',
+    rollId:rollId,
+    rolledFrom:closeT.id
+  };
+  closeT.rolledTo=openT.id;
+  TRADES.push(openT);
+  if(typeof saveData==='function')saveData();
+  if(typeof invalidateTradeCache==='function')invalidateTradeCache();
+  if(typeof noteDataChange==='function'){try{noteDataChange();}catch(e){}}
+  return {ok:true,rollId:rollId,matched:matched,close:closeT,open:openT,net:rollNet(closeT,openT)};
+}
+function rollNet(closeT,openT){
+  return (Number(openT&&openT.cr)||0)-(Number(closeT&&closeT.db)||0);
+}
+function listRolls(){
+  var by={}, i, t;
+  if(typeof TRADES==='undefined')return [];
+  for(i=0;i<TRADES.length;i++){
+    t=TRADES[i];
+    if(!t.rollId)continue;
+    (by[t.rollId]=by[t.rollId]||[]).push(t);
+  }
+  return Object.keys(by).map(function(id){
+    var legs=by[id];
+    var closed=null, opened=null;
+    for(i=0;i<legs.length;i++){
+      t=legs[i];
+      if(t.outcome==='Rolled'||t.rolledTo)closed=t;
+      if(t.rolledFrom||(closed&&t.id===closed.rolledTo))opened=t;
+    }
+    if(!opened){
+      for(i=0;i<legs.length;i++){ if(legs[i]!==closed)opened=legs[i]; }
+    }
+    return {rollId:id,close:closed,open:opened,net:(closed&&opened)?rollNet(closed,opened):0};
+  });
+}
+function rollLogCardHTML(){
+  var rows=listRolls().map(function(r){
+    var c=r.close||{}, o=r.open||{};
+    var money=function(n){return typeof fc==='function'?fc(n):('$'+Number(n).toFixed(2));};
+    return '<tr><td>'+(c.cd||c.d||'')+'</td><td><strong style="color:var(--white)">'+(c.ticker||o.ticker||'')+'</strong></td>'+
+      '<td>'+(c.type||'')+' $'+(c.strike||'')+' '+(c.exp||'')+'</td>'+
+      '<td>'+(o.type||'')+' $'+(o.strike||'')+' '+(o.exp||'')+'</td>'+
+      '<td class="num">'+money(r.net)+'</td></tr>';
+  }).join('');
+  if(!rows)rows='<tr><td colspan="5" style="color:var(--muted)">No rolls logged yet.</td></tr>';
+  return '<div class="card" id="roll-log-card" data-roll-card="1" style="margin-top:16px;">'+
+    '<h3>Roll log</h3>'+
+    '<p style="font-size:12px;color:var(--muted);margin:0 0 10px;">A roll is a linked close of the old short and open of the new one. Net is new credit minus the buyback debit. The original credit stays on the closed leg.</p>'+
+    '<table class="data" style="width:100%;font-size:12px;"><thead><tr><th>Date</th><th>Ticker</th><th>Closed</th><th>Opened</th><th class="num">Roll net</th></tr></thead><tbody>'+rows+'</tbody></table>'+
+    '<p style="font-size:12px;color:var(--muted);margin:12px 0 0;">If the trade being rolled is open in the log (same ticker, type and strike), it is closed as Rolled with this debit. Contracts default to that trade\'s count.</p>'+
+    '<div class="form-row" style="margin-top:12px;">'+
+      '<div class="form-group"><label for="roll-date">Date</label><input type="text" id="roll-date" placeholder="YYYY-MM-DD"></div>'+
+      '<div class="form-group"><label for="roll-ticker">Ticker</label><input type="text" id="roll-ticker"></div>'+
+      '<div class="form-group"><label for="roll-ctype">Close type</label><select id="roll-ctype"><option>CC</option><option>CSP</option></select></div>'+
+      '<div class="form-group"><label for="roll-cstrike">Close strike</label><input type="number" id="roll-cstrike"></div>'+
+      '<div class="form-group"><label for="roll-cexp">Close expiry</label><input type="text" id="roll-cexp" placeholder="e.g. Dec 18, 2026"></div>'+
+      '<div class="form-group"><label for="roll-debit">Buyback debit ($)</label><input type="number" step="0.01" id="roll-debit" placeholder="0 if none"></div>'+
+      '<div class="form-group"><label for="roll-ccredit">Close credit already on book ($)</label><input type="number" step="0.01" id="roll-ccredit" placeholder="only if not in the log"></div>'+
+      '<div class="form-group"><label for="roll-qty">Contracts</label><input type="number" min="1" step="1" id="roll-qty" placeholder="same as open trade"></div>'+
+      '<div class="form-group"><label for="roll-otype">New type</label><select id="roll-otype"><option>CC</option><option>CSP</option></select></div>'+
+      '<div class="form-group"><label for="roll-ostrike">New strike</label><input type="number" id="roll-ostrike"></div>'+
+      '<div class="form-group"><label for="roll-oexp">New expiry</label><input type="text" id="roll-oexp" placeholder="e.g. Jan 15, 2027"></div>'+
+      '<div class="form-group"><label for="roll-ocredit">New credit ($)</label><input type="number" step="0.01" id="roll-ocredit"></div>'+
+    '</div>'+
+    '<button class="btn btn-green" id="roll-save">Log roll</button>'+
+    '</div>';
+}
+function bindRollLog(){
+  var btn=typeof document!=='undefined'&&document.getElementById&&document.getElementById('roll-save');
+  if(!btn||btn._bound)return;
+  btn._bound=true;
+  btn.addEventListener('click',function(){
+    var r=logRoll({
+      date:(document.getElementById('roll-date').value||''),
+      ticker:(document.getElementById('roll-ticker').value||'').toUpperCase(),
+      close:{type:document.getElementById('roll-ctype').value,strike:document.getElementById('roll-cstrike').value,exp:document.getElementById('roll-cexp').value,debit:document.getElementById('roll-debit').value,credit:document.getElementById('roll-ccredit').value,qty:(document.getElementById('roll-qty')||{}).value},
+      open:{type:document.getElementById('roll-otype').value,strike:document.getElementById('roll-ostrike').value,exp:document.getElementById('roll-oexp').value,credit:document.getElementById('roll-ocredit').value,qty:(document.getElementById('roll-qty')||{}).value}
+    });
+    if(!r.ok){ if(typeof showToast==='function')showToast('❌ '+(r.error||'Roll failed')); return; }
+    if(typeof showToast==='function')showToast(['✅ Roll logged'+(r.matched?' (closed the open '+r.close.ticker+' $'+r.close.strike+' '+r.close.type+')':'')+', net ',{money:r.net}]);
+    if(typeof renderTradeLog==='function')renderTradeLog();
+  });
+}
+
+function bindBenchSave(){
+  var btn=typeof document!=='undefined'&&document.getElementById&&document.getElementById('bench-save');
+  if(!btn||btn._bound)return;
+  btn._bound=true;
+  btn.addEventListener('click',function(){
+    var src=(document.getElementById('bench-source').value||'').trim();
+    var ret=(document.getElementById('bench-ret').value||'').trim();
+    var start=(document.getElementById('bench-start').value||'').trim();
+    var end=(document.getElementById('bench-end').value||'').trim();
+    if((ret||start||end)&&!src){
+      if(typeof showToast==='function')showToast('❌ Add a source before saving a benchmark figure');
+      return;
+    }
+    saveBench({
+      startPx:start?Number(start):null,
+      startDate:document.getElementById('bench-start-date').value||'',
+      endPx:end?Number(end):null,
+      returnPct:ret?Number(ret):null,
+      source:src,
+      asOf:document.getElementById('bench-asof').value||''
+    });
+    if(typeof showToast==='function')showToast('✅ Benchmark saved');
+    if(typeof renderPerformance==='function')renderPerformance();
+  });
+}
+
+function renderAfterTaxROCBlock(){
+  var a=afterTaxAnnualizedROC();
+  var money=function(n){return typeof fc==='function'?fc(n):('$'+Number(n).toFixed(0));};
+  return '<div class="card" data-after-tax-roc="1" style="margin-bottom:16px;">'+
+    '<h3>After-tax annualized return</h3>'+
+    '<p style="font-size:12px;color:var(--muted);margin:0 0 8px;">'+a.note+' Window '+(a.start||'—')+' to '+(a.end||'—')+'.</p>'+
+    '<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;">'+
+      '<div><div style="font-size:10px;color:var(--muted);text-transform:uppercase;">Pre-tax annualized</div><div style="font-size:20px;font-weight:700;">'+pctStr(a.annualized)+'</div></div>'+
+      '<div><div style="font-size:10px;color:var(--muted);text-transform:uppercase;">Set-aside</div><div style="font-size:20px;font-weight:700;">'+money(a.setAside)+'</div><div style="font-size:10px;color:var(--muted);">'+a.setAsideSource+'</div></div>'+
+      '<div><div style="font-size:10px;color:var(--muted);text-transform:uppercase;">After-tax annualized</div><div style="font-size:20px;font-weight:700;">'+pctStr(a.afterTaxAnnualized)+'</div></div>'+
+    '</div></div>';
+}
+
+/* ---- Renderer wraps ---- */
+function patchDashboard(){
+  var pane=typeof document!=='undefined'&&document.getElementById&&document.getElementById('pane-dashboard');
+  if(!pane||!pane.innerHTML)return;
+  if(typeof pane.insertAdjacentHTML==='function'&&typeof pane.querySelectorAll==='function'){swapMonthlyGoalCardInDom(pane);return;}
+  pane.innerHTML=replaceMonthlyGoalProgress(pane.innerHTML);
+}
+function hookRenderers(){
+  if(typeof renderDashboard==='function' && !renderDashboard._visuals){
+    var _d=renderDashboard;
+    renderDashboard=function(){
+      applyMotionClass();
+      ensureVisualsStyle();
+      _d.apply(this,arguments);
+      patchDashboard();
+    };
+    renderDashboard._visuals=true;
+  }
+  if(typeof renderMargin==='function' && !renderMargin._visuals){
+    var _m=renderMargin;
+    renderMargin=function(){
+      _m.apply(this,arguments);
+      var pane=document.getElementById&&document.getElementById('pane-margin');
+      if(!pane)return;
+      var meter=marginMeterHTML(marginLoanPct());
+      if(pane.innerHTML.indexOf('data-margin-meter')>=0)return;
+      wtPaneInsert(pane,meter,'afterH2');
+    };
+    renderMargin._visuals=true;
+  }
+  if(typeof renderPerformance==='function' && !renderPerformance._visuals){
+    var _p=renderPerformance;
+    renderPerformance=function(){
+      _p.apply(this,arguments);
+      var pane=document.getElementById&&document.getElementById('pane-performance');
+      if(!pane)return;
+      if(pane.innerHTML.indexOf('data-roc-card')<0){
+        wtPaneInsert(pane,renderROCCompareCard(),'afterH2');
+      }
+      bindBenchSave();
+    };
+    renderPerformance._visuals=true;
+  }
+  if(typeof renderTax==='function' && !renderTax._visuals){
+    var _t=renderTax;
+    renderTax=function(){
+      _t.apply(this,arguments);
+      var pane=document.getElementById&&document.getElementById('pane-tax');
+      if(!pane)return;
+      if(pane.innerHTML.indexOf('data-after-tax-roc')<0){
+        var block=renderAfterTaxROCBlock();
+        wtPaneInsert(pane,block,'afterH2');
+      }
+    };
+    renderTax._visuals=true;
+  }
+  if(typeof renderTradeLog==='function' && !renderTradeLog._visuals){
+    var _l=renderTradeLog;
+    renderTradeLog=function(){
+      _l.apply(this,arguments);
+      var pane=document.getElementById&&document.getElementById('pane-tradelog');
+      if(!pane)return;
+      if(pane.innerHTML.indexOf('data-roll-card')<0){
+        wtPaneInsert(pane,rollLogCardHTML(),'end');
+      }
+      bindRollLog();
+    };
+    renderTradeLog._visuals=true;
+  }
+  if(typeof renderSettings==='function' && !renderSettings._visuals){
+    var _s=renderSettings;
+    renderSettings=function(){
+      _s.apply(this,arguments);
+      var pane=document.getElementById&&document.getElementById('pane-settings');
+      if(!pane)return;
+      if(pane.innerHTML.indexOf('id="set-motion"')<0){
+        var sel='<div class="form-group"><label>Motion</label><select id="set-motion">'+
+          '<option value="system"'+(motionPref()==='system'?' selected':'')+'>Match the system (honors reduced motion)</option>'+
+          '<option value="on"'+(motionPref()==='on'?' selected':'')+'>Always on</option>'+
+          '<option value="off"'+(motionPref()==='off'?' selected':'')+'>Always off</option>'+
+          '</select></div>';
+        /* Insert into the live DOM; re-parsing the pane would drop the Save / Export / Clear handlers. */
+        var sbtn=document.getElementById('set-save-btn');
+        var prevEl=sbtn&&sbtn.previousElementSibling;
+        if(prevEl&&typeof prevEl.insertAdjacentHTML==='function'&&prevEl.tagName==='DIV'){
+          prevEl.insertAdjacentHTML('beforeend',sel);
+        }else if(sbtn&&typeof sbtn.insertAdjacentHTML==='function'){
+          sbtn.insertAdjacentHTML('beforebegin',sel);
+        }else if(typeof pane.insertAdjacentHTML==='function'){
+          pane.insertAdjacentHTML('beforeend','<div class="card"><h3>Motion</h3>'+sel+'</div>');
+        }else{
+          pane.innerHTML=String(pane.innerHTML||'').replace('</div>\n      <button class="btn btn-green" id="set-save-btn">', sel+'</div>\n      <button class="btn btn-green" id="set-save-btn">');
+          if(pane.innerHTML.indexOf('id="set-motion"')<0)pane.innerHTML+= '<div class="card"><h3>Motion</h3>'+sel+'</div>';
+        }
+      }
+    };
+    renderSettings._visuals=true;
+  }
+  if(typeof savePrefs==='function' && !savePrefs._visuals){
+    var _sp=savePrefs;
+    savePrefs=function(){
+      var p=loadPrefsObj();
+      var m=document.getElementById&&document.getElementById('set-motion');
+      if(m&&m.value)p.motion=m.value;
+      savePrefsObj(p);
+      _sp.apply(this,arguments);
+      /* Re-write motion after original save, which may overwrite wt_prefs. */
+      var p2=loadPrefsObj();
+      if(m&&m.value)p2.motion=m.value;
+      savePrefsObj(p2);
+      applyMotionClass();
+    };
+    savePrefs._visuals=true;
+  }
+  if(typeof outcomeBadge==='function' && !outcomeBadge._visuals){
+    var _ob=outcomeBadge;
+    outcomeBadge=function(o){
+      var html=_ob.apply(this,arguments);
+      if(isAssignmentOutcome(o)&&/loss/i.test(String(html))){
+        html=String(html).replace(/loss(es)?/ig,'assigned');
+      }
+      return html;
+    };
+    outcomeBadge._visuals=true;
+  }
+}
+
+hookRenderers();
+ensureVisualsStyle();
+applyMotionClass();
+
+var g=typeof window!=='undefined'?window:null;
+var root=typeof globalThis!=='undefined'?globalThis:(typeof window!=='undefined'?window:this);
+if(!g)g=root;
+
+g.motionEnabled=motionEnabled;
+g.motionPref=motionPref;
+g.applyMotionClass=applyMotionClass;
+g.mountainSvg=mountainSvg;
+g.resetSummitPaint=resetSummitPaint;
+g.summitPaintedState=summitPaintedState;
+g.goalWheelHTML=goalWheelHTML;
+g.replaceMonthlyGoalProgress=replaceMonthlyGoalProgress;
+g.contractGlyphs=contractGlyphs;
+g.capturePct=capturePct;
+g.tightnessPct=tightnessPct;
+g.strikeBelowBasis=strikeBelowBasis;
+g.marginLoanPct=marginLoanPct;
+g.marginMeterHTML=marginMeterHTML;
+g.isAssignmentOutcome=isAssignmentOutcome;
+g.isLossOutcome=isLossOutcome;
+g.outcomeShowsAsLoss=outcomeShowsAsLoss;
+g.annualizedROC=annualizedROC;
+g.benchmarkReturn=benchmarkReturn;
+g.afterTaxAnnualizedROC=afterTaxAnnualizedROC;
+g.forecastedTaxSetAside=forecastedTaxSetAside;
+g.deployedCapital=deployedCapital;
+g.spyQuoteFromPrices=spyQuoteFromPrices;
+g.logRoll=logRoll;
+g.listRolls=listRolls;
+g.rollNet=rollNet;
+g.loadBench=loadBench;
+g.saveBench=saveBench;
+g.renderExpirationCalendar=renderExpirationCalendar;
+g.hookVisualsRenderers=hookRenderers;
+if(root&&root!==g){
+  var keys=['motionEnabled','motionPref','applyMotionClass','mountainSvg','resetSummitPaint','summitPaintedState','goalWheelHTML','replaceMonthlyGoalProgress','contractGlyphs','capturePct','tightnessPct','strikeBelowBasis','marginLoanPct','marginMeterHTML','isAssignmentOutcome','isLossOutcome','outcomeShowsAsLoss','annualizedROC','benchmarkReturn','afterTaxAnnualizedROC','forecastedTaxSetAside','deployedCapital','spyQuoteFromPrices','logRoll','listRolls','rollNet','loadBench','saveBench','renderExpirationCalendar','hookVisualsRenderers','renderDashboard','renderMargin','renderPerformance','renderTax','renderTradeLog','renderSettings','savePrefs','outcomeBadge'];
+  keys.forEach(function(k){ if(typeof g[k]!=='undefined') root[k]=g[k]; if(typeof this[k]!=='undefined'&&root[k]==null) root[k]=this[k]; });
+}
+/* ---- Form-field names and link/contrast fixes (accessibility) ----
+   Some fields sit next to a <label> that is not tied to them, and a few have no label at all.
+   Tie the visible label to its field, or name the field from its placeholder/title. Runs on
+   every render through one MutationObserver (childList only, so its own attribute writes do
+   not retrigger it). */
+var WT_FIELD_NAMES={goal:'Monthly premium goal',capture:'Profit capture target','set-motion':'Motion','bench-start':'Benchmark start date','bench-end':'Benchmark end date'};
+var _wtFieldSeq=0;
+function wtLabelFields(root){
+  if(typeof document==='undefined'||!document.querySelectorAll)return 0;
+  root=root||document;
+  var n=0,els=root.querySelectorAll('input,select,textarea');
+  for(var i=0;i<els.length;i++){
+    var el=els[i],ty=String(el.type||'').toLowerCase();
+    if(ty==='hidden'||ty==='button'||ty==='submit'||ty==='reset')continue;
+    if(el.getAttribute('aria-label')||el.getAttribute('aria-labelledby'))continue;
+    if(el.closest&&el.closest('label'))continue;
+    if(el.id){
+      var tied=false,ls=document.getElementsByTagName('label');
+      for(var j=0;j<ls.length;j++){if(ls[j].htmlFor===el.id){tied=true;break;}}
+      if(tied)continue;
+    }
+    var lab=null,prev=el.previousElementSibling;
+    if(prev&&prev.tagName==='LABEL'&&!prev.htmlFor)lab=prev;
+    else if(el.parentElement){
+      var pl=el.parentElement.querySelectorAll(':scope > label'),pc=el.parentElement.querySelectorAll(':scope > input,:scope > select,:scope > textarea');
+      if(pl.length===1&&pc.length===1&&!pl[0].htmlFor)lab=pl[0];
+    }
+    if(lab){
+      if(!el.id)el.id='wt-field-'+(++_wtFieldSeq);
+      lab.htmlFor=el.id;n++;continue;
+    }
+    var key=el.getAttribute('data-key')||el.id||el.name||'';
+    var name=WT_FIELD_NAMES[key]||el.getAttribute('title')||el.getAttribute('placeholder')||'';
+    if(!name&&prev&&prev.textContent&&prev.textContent.trim().length<60)name=prev.textContent.trim();
+    if(!name&&key)name=key.replace(/[-_]+/g,' ');
+    if(name){el.setAttribute('aria-label',name);n++;}
+  }
+  return n;
+}
+(function(){
+  if(typeof document==='undefined'||!document.createElement)return;
+  try{
+    var st=document.createElement('style');
+    st.textContent='.tab-pane a:not(.btn):not([class*=btn]),.alert-box a{text-decoration:underline}#set-clear-all-btn{background:#b62324!important;color:#fff!important}';
+    (document.head||document.documentElement).appendChild(st);
+  }catch(e){}
+  var pending=false;
+  function run(){pending=false;try{wtLabelFields(document);}catch(e){}}
+  try{
+    if(typeof MutationObserver==='function'&&document.body){
+      new MutationObserver(function(){if(!pending){pending=true;setTimeout(run,0);}}).observe(document.body,{childList:true,subtree:true});
+    }
+  }catch(e){}
+  run();
+})();
+
+/* ---- Automatic SPY benchmark from the export sidecar ---- */
+/* S&P 500 (SPY) benchmark history from an optional data file placed next to this one.
+   Reads SCHWAB_EXPORT.benchmark.closes when present. Never invents a return.
+   Manual entry stays as a hidden fallback only when no series exists. */
+
+
+if(typeof formatMonthDay!=='function'){
+  formatMonthDay=function(iso){
+    var s=String(iso||'').slice(0,10);
+    if(typeof fmtD==='function' && /^\d{4}-\d{2}-\d{2}$/.test(s)) return fmtD(s);
+    var p=s.split('-');
+    var mn=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+    return (mn[+p[1]-1]||'')+' '+(+p[2]||s);
+  };
+}
+if(typeof formatChicagoStamp!=='function'){
+  formatChicagoStamp=function(ts){
+    if(ts==null||ts==='') return '';
+    var raw=String(ts).trim();
+    if(/^\d{4}-\d{2}-\d{2}$/.test(raw)) return formatMonthDay(raw);
+    var d=typeof parseLooseDate==='function'?parseLooseDate(raw):new Date(raw);
+    if(!d||isNaN(d.getTime())) return raw;
+    try{
+      var fmt=new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',month:'short',day:'numeric',hour:'numeric',minute:'2-digit',hour12:true});
+      var map={};
+      fmt.formatToParts(d).forEach(function(p){ if(p.type!=='literal') map[p.type]=p.value; });
+      var ap=String(map.dayPeriod||'').replace(/\./g,'').toUpperCase();
+      if(ap.indexOf('AM')===0) ap='AM';
+      if(ap.indexOf('PM')===0) ap='PM';
+      return (map.month||'')+' '+(map.day||'')+', '+(map.hour||'')+':'+(map.minute||'')+' '+ap+' CT';
+    }catch(e){ return raw; }
+  };
+}
+
+function sidecarBenchmark(){
+  var b=null;
+  try{
+    if(typeof SCHWAB_EXPORT!=='undefined'&&SCHWAB_EXPORT&&SCHWAB_EXPORT.benchmark)b=SCHWAB_EXPORT.benchmark;
+  }catch(e){}
+  if(!b||!Array.isArray(b.closes)||!b.closes.length)return null;
+  return b;
+}
+
+function isoDayNum(iso){
+  var p=String(iso||'').slice(0,10).split('-');
+  if(p.length<3)return null;
+  var n=Date.UTC(+p[0],+p[1]-1,+p[2]);
+  return isNaN(n)?null:n/86400000;
+}
+
+function closestTradingClose(closes, iso){
+  if(!closes||!closes.length||!iso)return null;
+  var target=String(iso).slice(0,10);
+  var targetN=isoDayNum(target);
+  if(targetN==null)return null;
+  var best=null,bestAbs=Infinity,bestOnOrBefore=false;
+  for(var i=0;i<closes.length;i++){
+    var row=closes[i];
+    if(!row||!row[0])continue;
+    var d=String(row[0]).slice(0,10);
+    var dn=isoDayNum(d);
+    var px=Number(row[1]);
+    if(dn==null||!isFinite(px)||px<=0)continue;
+    var abs=Math.abs(dn-targetN);
+    var onOrBefore=d<=target;
+    if(abs<bestAbs||(abs===bestAbs&&onOrBefore&&!bestOnOrBefore)){
+      bestAbs=abs;
+      bestOnOrBefore=onOrBefore;
+      best={date:d,close:px,deltaDays:dn-targetN};
+    }
+  }
+  return best;
+}
+
+function benchStamp(ts, now){
+  if(typeof isStaleTimestamp==='function')return isStaleTimestamp(ts, now);
+  return null;
+}
+
+function benchmarkAsOf(bench){
+  if(!bench)return '';
+  if(bench.generated)return bench.generated;
+  if(bench.closes&&bench.closes.length)return String(bench.closes[bench.closes.length-1][0]||'');
+  return '';
+}
+
+function marketSessionDateISO(d){
+  if(!d)return '';
+  if(typeof etISO==='function'&&typeof etParts==='function') return etISO(etParts(d));
+  try{
+    var fmt=new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'});
+    return fmt.format(d);
+  }catch(e){ return ''; }
+}
+function benchmarkIsStale(bench, now){
+  if(!bench)return null;
+  var close=null;
+  try{ if(typeof lastCompletedSessionClose==='function') close=lastCompletedSessionClose(now); }catch(e){}
+  var closeISO=close?marketSessionDateISO(close):'';
+  var stale=false;
+  var asOf=benchmarkAsOf(bench);
+  if(asOf){
+    var marked=benchStamp(asOf, now);
+    if(marked) stale=true;
+  }
+  if(bench.closes&&bench.closes.length){
+    var last=String(bench.closes[bench.closes.length-1][0]||'').slice(0,10);
+    /* Compare trading-day calendar dates in America/New_York, not UTC midnight. */
+    if(last && closeISO && last<closeISO) stale=true;
+    else if(last && closeISO && last>=closeISO) { /* last close is this session or later: not stale from the series */ }
+  }
+  return stale?true:(stale===false?false:null);
+}
+
+function lastSeriesCloseDate(series){
+  if(!series||!series.closes||!series.closes.length) return '';
+  return String(series.closes[series.closes.length-1][0]||'').slice(0,10);
+}
+function benchNow(){
+  try{ if(typeof _WT_BENCH_NOW!=='undefined'&&_WT_BENCH_NOW) return new Date(_WT_BENCH_NOW.getTime?_WT_BENCH_NOW.getTime():_WT_BENCH_NOW); }catch(e){}
+  return new Date();
+}
+function lastSessionCloseNote(series, now){
+  /* When the series ends at the last completed session and the current
+     session is still open, say so instead of leaving only a generated clock. */
+  var last=lastSeriesCloseDate(series);
+  now=now||benchNow();
+  if(!last||typeof lastCompletedSessionClose!=='function') return '';
+  var close=lastCompletedSessionClose(now);
+  var closeISO=marketSessionDateISO(close);
+  var todayISO=marketSessionDateISO(now||new Date());
+  if(!closeISO||!todayISO) return '';
+  if(last===closeISO && closeISO<todayISO){
+    var label=typeof formatMonthDay==='function'?formatMonthDay(last):last;
+    return 'as of last session close ('+label+')';
+  }
+  return '';
+}
+function formatBenchAsOf(ts){
+  if(!ts) return '';
+  if(typeof formatChicagoStamp==='function') return formatChicagoStamp(ts);
+  return String(ts);
+}
+function spySparklineSVG(closes, startISO, endISO, opts){
+  opts=opts||{};
+  var a=String(startISO||'').slice(0,10), b=String(endISO||'').slice(0,10);
+  var pts=[];
+  (closes||[]).forEach(function(row){
+    if(!row) return;
+    var d=String(row[0]||'').slice(0,10), px=Number(row[1]);
+    if(!d||!isFinite(px)) return;
+    if(a&&d<a) return;
+    if(b&&d>b) return;
+    pts.push({d:d,px:px});
+  });
+  if(pts.length<2) return '';
+  var min=pts[0].px, max=pts[0].px;
+  pts.forEach(function(p){ if(p.px<min)min=p.px; if(p.px>max)max=p.px; });
+  var w=168, h=36, pad=3, span=(max-min)||1;
+  var path=pts.map(function(p,i){
+    var x=pad+(w-2*pad)*(i/(pts.length-1));
+    var y=pad+(h-2*pad)*(1-(p.px-min)/span);
+    return (i?'L':'M')+x.toFixed(1)+' '+y.toFixed(1);
+  }).join(' ');
+  var up=pts[pts.length-1].px>=pts[0].px;
+  var color=up?'var(--green)':'var(--red)';
+  var priv=(opts.private===true)||(typeof privacyOn==='function'&&privacyOn())||(typeof PRIV!=='undefined'&&PRIV);
+  var aria=priv?'SPY trend over the same window':('SPY from '+pts[0].d+' to '+pts[pts.length-1].d);
+  return '<svg class="spy-spark" data-spy-spark="1" viewBox="0 0 '+w+' '+h+'" width="168" height="36" role="img" aria-label="'+aria+'" style="display:block;margin-top:8px;">'+
+    '<path d="'+path+'" fill="none" stroke="'+color+'" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>'+
+    '</svg>';
+}
+
+var _benchmarkReturnManual=typeof benchmarkReturn==='function'?benchmarkReturn:function(){return {ret:null,annualized:null,note:'',source:''};};
+
+benchmarkReturn=function(opts){
+  opts=opts||{};
+  var roc=null;
+  try{if(typeof annualizedROC==='function')roc=annualizedROC({start:opts.start,end:opts.end});}catch(e){}
+  var start=opts.start||(roc&&roc.start)||'';
+  var end=opts.end||(roc&&roc.end)||'';
+  var days=(roc&&roc.days!=null)?roc.days:(start&&end&&typeof daysBetween==='function'?daysBetween(start,end):0);
+  var series=sidecarBenchmark();
+  if(series){
+    var startPt=closestTradingClose(series.closes,start);
+    var endPt=closestTradingClose(series.closes,end);
+    var asOf=benchmarkAsOf(series);
+    var stale=!!benchmarkIsStale(series, benchNow());
+    var source=series.source||'Price history file';
+    var symbol=series.symbol||'SPY';
+    var maxGap=7;
+    var startOk=startPt&&Math.abs(startPt.deltaDays)<=maxGap;
+    var endOk=endPt&&Math.abs(endPt.deltaDays)<=maxGap;
+    if(startOk&&endOk&&endPt.date>=startPt.date&&startPt.close>0){
+      var ret=(endPt.close-startPt.close)/startPt.close;
+      var ann=(days>0)?ret*365/days:null;
+      var asOfLabel=formatBenchAsOf(asOf);
+      var sessionNote=lastSessionCloseNote(series);
+      return {
+        ret:ret,
+        annualized:ann,
+        startPx:startPt.close,
+        endPx:endPt.close,
+        startDate:startPt.date,
+        endDate:endPt.date,
+        days:days,
+        source:source,
+        asOf:asOf,
+        asOfLabel:asOfLabel,
+        sessionNote:sessionNote,
+        symbol:symbol,
+        auto:true,
+        stale:stale,
+        missing:false,
+        note:symbol+' '+startPt.date+' close to '+endPt.date+' close · source: '+source+(stale?' · stale':'')
+      };
+    }
+    var asOfLabelMiss=formatBenchAsOf(asOf);
+    var sessionNoteMiss=lastSessionCloseNote(series);
+    return {
+      ret:null,annualized:null,days:days,source:source,asOf:asOf,asOfLabel:asOfLabelMiss,sessionNote:sessionNoteMiss,symbol:symbol,
+      auto:true,stale:stale,missing:true,
+      note:symbol+' history is present but does not cover this window. Enter a start and end close below. · source: '+source+(stale?' · stale':'')
+    };
+  }
+  var manual=_benchmarkReturnManual(opts);
+  manual.auto=false;
+  manual.missing=true;
+  if(manual.ret==null){
+    var extra='To compare, enter a start and end close for the S&P 500 below.';
+    if(manual.note&&manual.note.indexOf('Enter a start and end close')<0)manual.note=manual.note+' '+extra;
+  }
+  return manual;
+};
+
+var _renderROCCompareCardOrig=typeof renderROCCompareCard==='function'?renderROCCompareCard:null;
+
+renderROCCompareCard=function(){
+  var roc=typeof annualizedROC==='function'?annualizedROC():{start:'',end:'',days:0,annualized:null,roc:null,income:0,capital:0,method:''};
+  var bench=benchmarkReturn({start:roc.start,end:roc.end});
+  var money=function(n){return typeof fc==='function'?fc(n):('$'+Number(n).toFixed(0));};
+  var pct=function(n){return typeof pctStr==='function'?pctStr(n):(n==null?'—':(n*100).toFixed(1)+'%');};
+  var benchFig=bench.ret==null?'—':pct(bench.ret)+' <span style="color:var(--muted);font-weight:500">('+pct(bench.annualized)+' ann.)</span>';
+  var fresh='';
+  if(typeof freshnessLine==='function')fresh=freshnessLine(['spy_bench'],{quiet:true});
+  var staleBanner=bench.stale?'<div class="alert-box alert-gold" data-bench-stale="1" style="margin-top:10px;">S&amp;P 500 history is stale (older than the last completed session close). Enter newer closes in the fields below.</div>':'';
+  var series=sidecarBenchmark();
+  var spark=(!bench.missing&&series)?spySparklineSVG(series.closes, bench.startDate||roc.start, bench.endDate||roc.end, {}):'';
+  var form='';
+  if(!sidecarBenchmark()){
+    form='<p data-bench-fallback="1" style="font-size:12px;color:var(--muted);margin:12px 0 8px;">Enter a start close, or a period return, for the S&amp;P 500 below to compare.</p>'+
+      '<div class="form-row">'+
+        '<div class="form-group"><label>Benchmark start close</label><input type="number" step="0.01" id="bench-start" value="'+(bench.startPx!=null?bench.startPx:'')+'"></div>'+
+        '<div class="form-group"><label>Start date</label><input type="text" id="bench-start-date" placeholder="YYYY-MM-DD" value="'+((typeof loadBench==='function'&&loadBench().startDate)||roc.start||'')+'"></div>'+
+        '<div class="form-group"><label>End close (blank = live quote if any)</label><input type="number" step="0.01" id="bench-end" value="'+((typeof loadBench==='function'&&loadBench().endPx!=null)?loadBench().endPx:'')+'"></div>'+
+        '<div class="form-group"><label>Or period return %</label><input type="number" step="0.01" id="bench-ret" value="'+((typeof loadBench==='function'&&loadBench().returnPct!=null)?loadBench().returnPct:'')+'"></div>'+
+        '<div class="form-group"><label>Source (required if you enter a figure)</label><input type="text" id="bench-source" placeholder="e.g. Yahoo Finance close" value="'+((typeof loadBench==='function'&&loadBench().source)||'')+'"></div>'+
+        '<div class="form-group"><label>As-of date</label><input type="text" id="bench-asof" placeholder="YYYY-MM-DD" value="'+((typeof loadBench==='function'&&loadBench().asOf)||'')+'"></div>'+
+      '</div>'+
+      '<button class="btn btn-outline" id="bench-save">Save benchmark</button>';
+  }
+  return '<div class="card" data-roc-card="1" style="margin-bottom:16px;">'+
+    '<h3>Annualized return vs S&P 500</h3>'+
+    fresh+
+    '<p style="font-size:12px;color:var(--muted);margin:0 0 12px;">Same window: '+(roc.start||'—')+' to '+(roc.end||'—')+' ('+roc.days+' days). '+(roc.method||'')+'</p>'+
+    '<div class="roc-compare">'+
+      '<div style="background:#0d111788;border-radius:8px;padding:12px;"><div style="font-size:10px;color:var(--muted);text-transform:uppercase;">Your annualized ROC</div>'+
+        '<div style="font-size:22px;font-weight:700;color:var(--white)">'+pct(roc.annualized)+'</div>'+
+        '<div style="font-size:11px;color:var(--muted);margin-top:4px;">Period '+pct(roc.roc)+' · premium '+money(roc.income)+' on '+money(roc.capital)+' capital</div></div>'+
+      '<div style="background:#0d111788;border-radius:8px;padding:12px;" data-bench-asof="'+(bench.asOf||'')+'"><div style="font-size:10px;color:var(--muted);text-transform:uppercase;">'+(bench.symbol||'SPY')+' same window</div>'+
+        '<div style="font-size:22px;font-weight:700;color:var(--white)">'+benchFig+'</div>'+
+        spark+
+        '<div style="font-size:11px;color:var(--muted);margin-top:4px;">'+(bench.note||'')+'</div>'+
+        ((bench.asOfLabel||bench.sessionNote)?'<div data-bench-asof-line="1"'+(bench.sessionNote?' data-session-close-note="1"':'')+' style="font-size:11px;color:var(--muted);margin-top:2px;">'+(bench.asOfLabel?('as-of '+bench.asOfLabel):'')+(bench.asOfLabel&&bench.sessionNote?' · ':'')+(bench.sessionNote||'')+'</div>':'')+
+        '</div>'+
+    '</div>'+
+    staleBanner+
+    form+
+    '</div>';
+};
+
+if(typeof collectSourceTimes==='function'){
+  var _collectSourceTimes=collectSourceTimes;
+  collectSourceTimes=function(){
+    var t=_collectSourceTimes();
+    var b=sidecarBenchmark();
+    t.spyBench=b?benchmarkAsOf(b):'';
+    return t;
+  };
+}
+
+if(typeof freshRows==='function'){
+  var _freshRows=freshRows;
+  freshRows=function(){
+    var rows=_freshRows();
+    var already=false;
+    for(var i=0;i<rows.length;i++){if(rows[i].id==='spy_bench')already=true;}
+    if(!already){
+      var t=typeof collectSourceTimes==='function'?collectSourceTimes():{};
+      var r={id:'spy_bench',n:'S&P 500 (SPY) history',how:'Manual entry',src:'Closes you enter on the Performance tab',d:t.spyBench||'',tabs:'Performance'};
+      var st=typeof stampState==='function'?stampState(r.d):{state:'n',stale:null,ts:r.d||''};
+      r.state=st.state;r.stale=st.stale;
+      r.age=(r.d&&typeof parseLooseDate==='function'&&parseLooseDate(r.d))?Math.round((Date.now()-parseLooseDate(r.d).getTime())/86400000):null;
+      rows.push(r);
+    }
+    return rows;
+  };
+}
+
+if(typeof applySchwab==='function'){
+  var _applySchwabBench=applySchwab;
+  applySchwab=function(x,silent){
+    var out=_applySchwabBench(x,silent);
+    if(x&&x.benchmark&&Array.isArray(x.benchmark.closes)){
+      try{
+        if(typeof SCHWAB_EXPORT==='undefined'||!SCHWAB_EXPORT)window.SCHWAB_EXPORT=x;
+        else SCHWAB_EXPORT.benchmark=x.benchmark;
+      }catch(e){}
+    }
+    return out;
+  };
+}
+
+if(typeof window!=='undefined'){
+  window.sidecarBenchmark=sidecarBenchmark;
+  window.closestTradingClose=closestTradingClose;
+  window.benchmarkReturn=benchmarkReturn;
+  window.renderROCCompareCard=renderROCCompareCard;
+  window.lastSessionCloseNote=lastSessionCloseNote;
+  window.formatBenchAsOf=formatBenchAsOf;
+  window.spySparklineSVG=spySparklineSVG;
+  if(typeof formatChicagoStamp==='function') window.formatChicagoStamp=formatChicagoStamp;
+  if(typeof formatMonthDay==='function') window.formatMonthDay=formatMonthDay;
+  if(typeof nyseSessionCloseHour==='function') window.nyseSessionCloseHour=nyseSessionCloseHour;
+  if(typeof freshRows==='function')window.freshRows=freshRows;
+  if(typeof collectSourceTimes==='function')window.collectSourceTimes=collectSourceTimes;
+  if(typeof applySchwab==='function')window.applySchwab=applySchwab;
+}
+
+/* ---- First paint after overlays ---- */
+// The app paints the saved tab before the overlays above have run. When the
+// welcome screen is skipped (demo, or a returning visitor) that early paint can
+// read overlay state that does not exist yet, so paint once more here.
+try{if(typeof showTab==='function'&&typeof currentTab!=='undefined')showTab(currentTab);}catch(e){}
 </script></body></html>
